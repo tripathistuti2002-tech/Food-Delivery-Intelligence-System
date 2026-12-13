@@ -1,0 +1,501 @@
+restaurant_id,restaurant_name,city,state,cuisine,rating,avg_prep_time_min,avg_order_value,commission_rate_pct,is_chain,opening_year
+REST0001,Restaurant_0001,Ahmedabad,Gujarat,Burger,4.29,38,665.54,27.8,True,2021
+REST0002,Restaurant_0002,Mumbai,Maharashtra,Burger,4.19,23,511.66,25.75,False,2020
+REST0003,Restaurant_0003,Mumbai,Maharashtra,Street Food,3.82,28,593.63,26.85,False,2024
+REST0004,Restaurant_0004,Mumbai,Maharashtra,Street Food,4.09,19,818.23,16.9,False,2019
+REST0005,Restaurant_0005,Ahmedabad,Gujarat,Chinese,3.51,22,698.94,18.47,False,2021
+REST0006,Restaurant_0006,Kolkata,West Bengal,Continental,4.27,36,732.3,25.93,False,2020
+REST0007,Restaurant_0007,Nashik,Maharashtra,Burger,3.29,39,422.81,23.7,True,2024
+REST0008,Restaurant_0008,Ahmedabad,Gujarat,Burger,3.48,17,556.83,20.0,False,2025
+REST0009,Restaurant_0009,Jaipur,Rajasthan,Continental,3.73,44,456.76,21.04,False,2018
+REST0010,Restaurant_0010,Ahmedabad,Gujarat,Continental,4.73,31,540.72,20.7,False,2020
+REST0011,Restaurant_0011,Kolkata,West Bengal,Continental,3.55,44,317.13,22.25,False,2018
+REST0012,Restaurant_0012,Chennai,Tamil Nadu,Chinese,4.2,36,561.08,21.36,False,2015
+REST0013,Restaurant_0013,Mumbai,Maharashtra,North Indian,3.12,16,565.49,20.91,False,2024
+REST0014,Restaurant_0014,Kolkata,West Bengal,Biryani,4.06,14,594.99,19.26,False,2022
+REST0015,Restaurant_0015,Chennai,Tamil Nadu,Biryani,4.83,42,390.77,20.84,False,2025
+REST0016,Restaurant_0016,Nashik,Maharashtra,Healthy,4.28,34,382.87,17.31,False,2018
+REST0017,Restaurant_0017,Nashik,Maharashtra,South Indian,3.12,40,470.63,17.48,False,2018
+REST0018,Restaurant_0018,Hyderabad,Telangana,Chinese,4.07,12,572.62,23.95,False,2017
+REST0019,Restaurant_0019,Mumbai,Maharashtra,Cafe,3.84,17,452.07,27.54,True,2018
+REST0020,Restaurant_0020,Bengaluru,Karnataka,Healthy,4.6,38,673.68,17.76,False,2023
+REST0021,Restaurant_0021,Delhi,Delhi,Cafe,4.0,39,601.07,26.87,False,2024
+REST0022,Restaurant_0022,Nashik,Maharashtra,Street Food,3.4,21,317.71,23.13,False,2016
+REST0023,Restaurant_0023,Jaipur,Rajasthan,Continental,3.99,44,384.34,27.39,False,2015
+REST0024,Restaurant_0024,Nashik,Maharashtra,Continental,3.74,17,612.76,20.14,False,2021
+REST0025,Restaurant_0025,Bengaluru,Karnataka,Desserts,3.08,22,569.17,23.97,False,2016
+REST0026,Restaurant_0026,Pune,Maharashtra,Maharashtrian,3.97,16,453.52,22.07,True,2023
+REST0027,Restaurant_0027,Kolkata,West Bengal,Healthy,4.05,30,353.13,27.71,False,2016
+REST0028,Restaurant_0028,Delhi,Delhi,Desserts,4.22,26,802.26,15.79,False,2018
+REST0029,Restaurant_0029,Delhi,Delhi,Street Food,4.51,31,519.66,15.76,False,2018
+REST0030,Restaurant_0030,Ahmedabad,Gujarat,Healthy,3.92,21,377.53,26.23,True,2020
+REST0031,Restaurant_0031,Nashik,Maharashtra,Maharashtrian,3.37,29,682.54,15.7,False,2024
+REST0032,Restaurant_0032,Mumbai,Maharashtra,Burger,3.67,27,403.55,26.8,False,2021
+REST0033,Restaurant_0033,Kolkata,West Bengal,Cafe,4.04,21,409.38,16.22,False,2018
+REST0034,Restaurant_0034,Pune,Maharashtra,Pizza,4.6,39,746.23,16.46,False,2022
+REST0035,Restaurant_0035,Chennai,Tamil Nadu,Pizza,4.05,40,794.71,19.3,True,2020
+REST0036,Restaurant_0036,Pune,Maharashtra,Healthy,3.99,15,530.85,24.45,False,2025
+REST0037,Restaurant_0037,Jaipur,Rajasthan,Healthy,3.94,21,629.37,22.5,False,2025
+REST0038,Restaurant_0038,Chennai,Tamil Nadu,Pizza,4.05,20,466.6,26.82,False,2024
+REST0039,Restaurant_0039,Bengaluru,Karnataka,North Indian,4.91,21,630.17,23.19,True,2016
+REST0040,Restaurant_0040,Bengaluru,Karnataka,Desserts,4.01,15,686.81,22.74,False,2017
+REST0041,Restaurant_0041,Kolkata,West Bengal,South Indian,3.93,24,682.61,22.41,False,2017
+REST0042,Restaurant_0042,Bengaluru,Karnataka,South Indian,4.07,33,274.42,20.28,True,2021
+REST0043,Restaurant_0043,Hyderabad,Telangana,South Indian,3.75,24,309.17,23.31,False,2023
+REST0044,Restaurant_0044,Pune,Maharashtra,Desserts,3.35,32,674.78,27.65,False,2016
+REST0045,Restaurant_0045,Hyderabad,Telangana,Cafe,3.27,14,569.1,27.64,True,2025
+REST0046,Restaurant_0046,Ahmedabad,Gujarat,Maharashtrian,3.72,40,816.0,16.44,True,2015
+REST0047,Restaurant_0047,Pune,Maharashtra,South Indian,4.58,29,312.14,20.92,False,2020
+REST0048,Restaurant_0048,Jaipur,Rajasthan,North Indian,4.58,36,843.8,22.7,False,2019
+REST0049,Restaurant_0049,Bengaluru,Karnataka,Maharashtrian,3.55,28,330.12,24.31,False,2025
+REST0050,Restaurant_0050,Ahmedabad,Gujarat,Street Food,3.98,35,268.86,18.91,False,2018
+REST0051,Restaurant_0051,Mumbai,Maharashtra,Desserts,4.11,30,789.39,27.78,False,2017
+REST0052,Restaurant_0052,Mumbai,Maharashtra,Maharashtrian,3.72,17,552.43,20.4,False,2021
+REST0053,Restaurant_0053,Jaipur,Rajasthan,Maharashtrian,4.64,19,422.01,18.71,False,2015
+REST0054,Restaurant_0054,Nashik,Maharashtra,Desserts,4.39,39,593.08,25.14,False,2022
+REST0055,Restaurant_0055,Bengaluru,Karnataka,Chinese,4.21,23,476.52,22.64,False,2016
+REST0056,Restaurant_0056,Nashik,Maharashtra,South Indian,4.08,12,843.17,26.76,True,2019
+REST0057,Restaurant_0057,Jaipur,Rajasthan,Pizza,3.35,29,714.39,16.38,True,2021
+REST0058,Restaurant_0058,Bengaluru,Karnataka,South Indian,4.66,35,643.56,15.71,False,2024
+REST0059,Restaurant_0059,Jaipur,Rajasthan,Biryani,4.31,40,443.26,27.26,False,2022
+REST0060,Restaurant_0060,Nashik,Maharashtra,Street Food,4.23,38,265.51,20.8,False,2024
+REST0061,Restaurant_0061,Hyderabad,Telangana,Burger,3.72,43,728.42,17.81,True,2023
+REST0062,Restaurant_0062,Delhi,Delhi,Burger,3.76,19,278.68,24.66,False,2022
+REST0063,Restaurant_0063,Bengaluru,Karnataka,Desserts,4.27,35,317.88,27.97,False,2018
+REST0064,Restaurant_0064,Pune,Maharashtra,Biryani,4.55,22,603.4,27.98,False,2018
+REST0065,Restaurant_0065,Nashik,Maharashtra,Desserts,4.83,40,704.15,27.52,True,2024
+REST0066,Restaurant_0066,Chennai,Tamil Nadu,Maharashtrian,3.72,19,495.37,17.04,True,2017
+REST0067,Restaurant_0067,Mumbai,Maharashtra,Maharashtrian,3.98,35,603.43,26.05,False,2024
+REST0068,Restaurant_0068,Chennai,Tamil Nadu,Pizza,3.11,39,834.19,16.61,False,2016
+REST0069,Restaurant_0069,Ahmedabad,Gujarat,Continental,2.94,31,418.78,19.64,False,2024
+REST0070,Restaurant_0070,Jaipur,Rajasthan,Continental,4.29,25,276.38,17.32,True,2017
+REST0071,Restaurant_0071,Ahmedabad,Gujarat,South Indian,3.67,27,383.12,19.63,False,2022
+REST0072,Restaurant_0072,Hyderabad,Telangana,Chinese,3.16,23,517.88,18.22,False,2025
+REST0073,Restaurant_0073,Nashik,Maharashtra,Desserts,3.53,15,716.42,26.66,False,2025
+REST0074,Restaurant_0074,Ahmedabad,Gujarat,Maharashtrian,4.2,28,501.55,27.84,False,2019
+REST0075,Restaurant_0075,Delhi,Delhi,Cafe,4.22,31,603.35,17.26,True,2016
+REST0076,Restaurant_0076,Ahmedabad,Gujarat,Biryani,3.31,36,589.49,16.69,False,2019
+REST0077,Restaurant_0077,Nashik,Maharashtra,Healthy,4.61,13,542.7,17.14,False,2021
+REST0078,Restaurant_0078,Pune,Maharashtra,South Indian,3.74,33,345.41,22.35,True,2020
+REST0079,Restaurant_0079,Kolkata,West Bengal,Continental,4.17,21,290.81,26.47,False,2023
+REST0080,Restaurant_0080,Kolkata,West Bengal,Desserts,4.07,35,371.78,24.69,True,2022
+REST0081,Restaurant_0081,Jaipur,Rajasthan,Healthy,4.04,28,412.12,20.49,False,2015
+REST0082,Restaurant_0082,Delhi,Delhi,South Indian,3.63,43,362.54,27.47,False,2025
+REST0083,Restaurant_0083,Hyderabad,Telangana,Street Food,4.04,15,365.47,22.0,True,2017
+REST0084,Restaurant_0084,Bengaluru,Karnataka,Biryani,4.17,20,615.03,25.2,False,2016
+REST0085,Restaurant_0085,Delhi,Delhi,South Indian,3.96,35,522.7,21.5,False,2017
+REST0086,Restaurant_0086,Delhi,Delhi,Burger,4.1,18,400.12,23.66,False,2024
+REST0087,Restaurant_0087,Jaipur,Rajasthan,Continental,4.55,20,391.48,19.89,False,2023
+REST0088,Restaurant_0088,Jaipur,Rajasthan,Burger,3.84,33,335.94,15.68,True,2019
+REST0089,Restaurant_0089,Chennai,Tamil Nadu,North Indian,4.34,28,665.08,22.96,False,2020
+REST0090,Restaurant_0090,Kolkata,West Bengal,Street Food,3.96,16,535.56,18.76,False,2018
+REST0091,Restaurant_0091,Ahmedabad,Gujarat,Healthy,4.69,22,648.73,22.16,False,2025
+REST0092,Restaurant_0092,Kolkata,West Bengal,Healthy,3.42,33,477.08,23.47,False,2020
+REST0093,Restaurant_0093,Ahmedabad,Gujarat,Maharashtrian,4.64,14,301.01,20.87,False,2016
+REST0094,Restaurant_0094,Pune,Maharashtra,North Indian,3.81,43,743.82,17.04,True,2020
+REST0095,Restaurant_0095,Delhi,Delhi,Desserts,5.0,25,274.95,25.47,False,2015
+REST0096,Restaurant_0096,Kolkata,West Bengal,South Indian,4.25,27,470.49,17.24,False,2016
+REST0097,Restaurant_0097,Chennai,Tamil Nadu,Chinese,4.43,33,601.08,16.68,False,2017
+REST0098,Restaurant_0098,Ahmedabad,Gujarat,Healthy,3.98,19,648.7,19.13,True,2016
+REST0099,Restaurant_0099,Hyderabad,Telangana,Maharashtrian,4.36,30,539.05,15.76,True,2024
+REST0100,Restaurant_0100,Nashik,Maharashtra,Chinese,4.36,44,729.34,19.59,False,2021
+REST0101,Restaurant_0101,Mumbai,Maharashtra,North Indian,3.99,43,537.75,24.85,False,2020
+REST0102,Restaurant_0102,Ahmedabad,Gujarat,Chinese,4.39,24,751.49,25.27,False,2023
+REST0103,Restaurant_0103,Ahmedabad,Gujarat,North Indian,2.54,44,398.11,20.94,False,2021
+REST0104,Restaurant_0104,Pune,Maharashtra,Continental,3.76,15,533.52,17.39,False,2021
+REST0105,Restaurant_0105,Bengaluru,Karnataka,North Indian,4.06,41,268.56,27.66,False,2021
+REST0106,Restaurant_0106,Nashik,Maharashtra,Desserts,4.28,25,596.9,25.71,False,2018
+REST0107,Restaurant_0107,Kolkata,West Bengal,Pizza,4.49,22,491.53,15.07,False,2015
+REST0108,Restaurant_0108,Ahmedabad,Gujarat,Biryani,3.94,14,658.71,22.89,True,2021
+REST0109,Restaurant_0109,Jaipur,Rajasthan,North Indian,3.87,32,695.4,27.29,True,2023
+REST0110,Restaurant_0110,Pune,Maharashtra,North Indian,4.44,14,509.81,27.08,False,2024
+REST0111,Restaurant_0111,Jaipur,Rajasthan,Continental,4.57,36,615.06,20.19,True,2017
+REST0112,Restaurant_0112,Ahmedabad,Gujarat,Cafe,4.38,13,689.22,22.95,True,2025
+REST0113,Restaurant_0113,Bengaluru,Karnataka,Biryani,3.98,29,752.07,23.01,True,2015
+REST0114,Restaurant_0114,Hyderabad,Telangana,Maharashtrian,5.0,26,313.08,24.49,False,2017
+REST0115,Restaurant_0115,Hyderabad,Telangana,Street Food,4.09,44,578.75,27.24,False,2024
+REST0116,Restaurant_0116,Kolkata,West Bengal,Biryani,4.15,27,804.89,21.06,False,2016
+REST0117,Restaurant_0117,Bengaluru,Karnataka,Continental,4.78,22,420.42,15.8,False,2020
+REST0118,Restaurant_0118,Bengaluru,Karnataka,Maharashtrian,4.74,36,627.17,24.39,False,2022
+REST0119,Restaurant_0119,Chennai,Tamil Nadu,Burger,4.37,40,419.39,27.3,False,2015
+REST0120,Restaurant_0120,Ahmedabad,Gujarat,Street Food,3.64,29,732.31,26.32,False,2016
+REST0121,Restaurant_0121,Delhi,Delhi,Burger,4.1,37,696.02,15.32,False,2019
+REST0122,Restaurant_0122,Mumbai,Maharashtra,North Indian,4.28,40,819.71,26.47,False,2023
+REST0123,Restaurant_0123,Mumbai,Maharashtra,South Indian,4.93,27,669.38,16.91,False,2023
+REST0124,Restaurant_0124,Jaipur,Rajasthan,Desserts,5.0,40,543.47,27.72,False,2018
+REST0125,Restaurant_0125,Delhi,Delhi,Healthy,3.78,38,574.67,24.64,False,2019
+REST0126,Restaurant_0126,Pune,Maharashtra,Street Food,4.43,17,717.65,16.64,False,2016
+REST0127,Restaurant_0127,Hyderabad,Telangana,Chinese,3.68,26,692.73,16.31,False,2019
+REST0128,Restaurant_0128,Pune,Maharashtra,Maharashtrian,3.99,13,320.69,18.61,True,2023
+REST0129,Restaurant_0129,Bengaluru,Karnataka,Pizza,3.66,37,429.48,17.98,False,2015
+REST0130,Restaurant_0130,Mumbai,Maharashtra,Continental,4.8,35,659.5,15.05,True,2017
+REST0131,Restaurant_0131,Nashik,Maharashtra,Cafe,4.16,13,310.53,26.57,True,2018
+REST0132,Restaurant_0132,Hyderabad,Telangana,Chinese,4.18,12,645.92,16.64,True,2015
+REST0133,Restaurant_0133,Mumbai,Maharashtra,Desserts,4.07,32,768.06,27.86,True,2024
+REST0134,Restaurant_0134,Kolkata,West Bengal,Desserts,4.22,24,470.65,18.43,True,2024
+REST0135,Restaurant_0135,Nashik,Maharashtra,Pizza,4.23,13,380.8,22.47,False,2018
+REST0136,Restaurant_0136,Delhi,Delhi,Burger,3.74,13,762.41,24.08,True,2016
+REST0137,Restaurant_0137,Mumbai,Maharashtra,Chinese,3.29,40,538.92,18.92,True,2020
+REST0138,Restaurant_0138,Delhi,Delhi,Pizza,3.45,27,749.35,20.93,False,2019
+REST0139,Restaurant_0139,Kolkata,West Bengal,South Indian,3.33,36,296.86,25.05,False,2016
+REST0140,Restaurant_0140,Jaipur,Rajasthan,Healthy,4.14,26,377.07,15.84,False,2019
+REST0141,Restaurant_0141,Mumbai,Maharashtra,Maharashtrian,3.68,42,250.62,19.7,False,2025
+REST0142,Restaurant_0142,Chennai,Tamil Nadu,Healthy,4.49,39,518.89,25.27,False,2016
+REST0143,Restaurant_0143,Pune,Maharashtra,Continental,4.16,41,779.26,19.32,False,2024
+REST0144,Restaurant_0144,Chennai,Tamil Nadu,Pizza,3.22,33,637.17,15.77,False,2015
+REST0145,Restaurant_0145,Pune,Maharashtra,South Indian,3.87,12,260.7,17.44,False,2019
+REST0146,Restaurant_0146,Delhi,Delhi,Pizza,3.09,25,264.85,23.8,False,2015
+REST0147,Restaurant_0147,Delhi,Delhi,Pizza,3.54,15,682.19,27.58,False,2022
+REST0148,Restaurant_0148,Nashik,Maharashtra,Burger,3.83,28,305.68,17.97,True,2019
+REST0149,Restaurant_0149,Mumbai,Maharashtra,Street Food,3.62,27,382.15,21.73,False,2021
+REST0150,Restaurant_0150,Bengaluru,Karnataka,Continental,4.9,30,669.06,18.13,False,2025
+REST0151,Restaurant_0151,Chennai,Tamil Nadu,Healthy,4.39,42,399.29,27.0,True,2024
+REST0152,Restaurant_0152,Mumbai,Maharashtra,Cafe,3.9,19,544.11,26.7,False,2022
+REST0153,Restaurant_0153,Pune,Maharashtra,Biryani,4.69,40,487.18,20.09,False,2018
+REST0154,Restaurant_0154,Delhi,Delhi,Pizza,3.61,37,456.27,15.48,True,2022
+REST0155,Restaurant_0155,Bengaluru,Karnataka,Street Food,3.9,26,401.55,22.9,False,2020
+REST0156,Restaurant_0156,Kolkata,West Bengal,Pizza,4.43,27,494.51,23.16,False,2022
+REST0157,Restaurant_0157,Pune,Maharashtra,Pizza,3.55,24,359.67,23.03,False,2022
+REST0158,Restaurant_0158,Pune,Maharashtra,Street Food,4.36,33,822.81,18.85,True,2023
+REST0159,Restaurant_0159,Bengaluru,Karnataka,Cafe,4.18,37,439.85,15.31,False,2023
+REST0160,Restaurant_0160,Jaipur,Rajasthan,Cafe,4.31,13,687.38,15.42,True,2020
+REST0161,Restaurant_0161,Chennai,Tamil Nadu,Desserts,4.86,44,425.59,25.13,False,2017
+REST0162,Restaurant_0162,Bengaluru,Karnataka,Healthy,4.25,15,407.32,21.9,True,2025
+REST0163,Restaurant_0163,Chennai,Tamil Nadu,Maharashtrian,4.11,17,539.63,18.53,False,2015
+REST0164,Restaurant_0164,Kolkata,West Bengal,Desserts,3.38,31,689.51,26.89,False,2021
+REST0165,Restaurant_0165,Delhi,Delhi,North Indian,4.14,15,252.35,26.5,False,2017
+REST0166,Restaurant_0166,Mumbai,Maharashtra,North Indian,3.83,36,352.67,25.61,False,2021
+REST0167,Restaurant_0167,Hyderabad,Telangana,Street Food,3.99,19,714.59,23.08,False,2019
+REST0168,Restaurant_0168,Jaipur,Rajasthan,South Indian,3.84,22,461.78,22.99,False,2015
+REST0169,Restaurant_0169,Ahmedabad,Gujarat,Healthy,4.27,31,763.24,21.9,False,2025
+REST0170,Restaurant_0170,Hyderabad,Telangana,Biryani,3.6,43,329.94,17.38,False,2023
+REST0171,Restaurant_0171,Jaipur,Rajasthan,Desserts,4.15,18,737.8,24.46,False,2018
+REST0172,Restaurant_0172,Mumbai,Maharashtra,Burger,3.58,40,623.26,21.77,False,2018
+REST0173,Restaurant_0173,Mumbai,Maharashtra,Biryani,3.24,33,351.09,22.1,False,2021
+REST0174,Restaurant_0174,Pune,Maharashtra,Desserts,3.9,29,257.41,23.95,False,2023
+REST0175,Restaurant_0175,Pune,Maharashtra,Continental,4.26,41,778.83,19.84,True,2025
+REST0176,Restaurant_0176,Hyderabad,Telangana,Cafe,3.7,33,423.33,24.16,False,2024
+REST0177,Restaurant_0177,Pune,Maharashtra,Chinese,4.11,38,394.82,18.23,False,2015
+REST0178,Restaurant_0178,Hyderabad,Telangana,Street Food,3.89,31,360.31,26.25,False,2015
+REST0179,Restaurant_0179,Pune,Maharashtra,Continental,3.58,27,463.01,27.82,False,2017
+REST0180,Restaurant_0180,Pune,Maharashtra,Biryani,4.3,22,564.32,22.69,False,2019
+REST0181,Restaurant_0181,Chennai,Tamil Nadu,Healthy,3.76,20,536.61,19.96,True,2015
+REST0182,Restaurant_0182,Chennai,Tamil Nadu,Desserts,4.22,14,760.73,18.75,True,2024
+REST0183,Restaurant_0183,Ahmedabad,Gujarat,Healthy,3.39,21,368.4,26.61,False,2022
+REST0184,Restaurant_0184,Delhi,Delhi,Continental,4.11,38,697.92,19.25,True,2016
+REST0185,Restaurant_0185,Jaipur,Rajasthan,Biryani,4.33,21,795.53,25.58,False,2024
+REST0186,Restaurant_0186,Delhi,Delhi,Chinese,4.21,27,272.12,20.31,True,2023
+REST0187,Restaurant_0187,Bengaluru,Karnataka,Street Food,4.45,24,700.73,26.44,False,2018
+REST0188,Restaurant_0188,Mumbai,Maharashtra,North Indian,4.34,39,414.69,20.61,True,2018
+REST0189,Restaurant_0189,Delhi,Delhi,North Indian,4.18,31,518.62,22.51,False,2022
+REST0190,Restaurant_0190,Hyderabad,Telangana,Street Food,4.43,24,286.64,16.59,False,2020
+REST0191,Restaurant_0191,Chennai,Tamil Nadu,Street Food,3.88,42,426.61,27.68,True,2025
+REST0192,Restaurant_0192,Nashik,Maharashtra,South Indian,4.28,12,317.26,22.32,False,2024
+REST0193,Restaurant_0193,Pune,Maharashtra,Cafe,4.06,16,389.72,23.05,False,2025
+REST0194,Restaurant_0194,Hyderabad,Telangana,Desserts,4.88,16,269.67,16.63,True,2021
+REST0195,Restaurant_0195,Mumbai,Maharashtra,Street Food,4.17,15,813.33,23.98,False,2023
+REST0196,Restaurant_0196,Ahmedabad,Gujarat,Pizza,3.47,17,787.19,20.54,False,2019
+REST0197,Restaurant_0197,Chennai,Tamil Nadu,Biryani,4.16,34,640.6,20.5,False,2023
+REST0198,Restaurant_0198,Mumbai,Maharashtra,Pizza,3.62,36,445.12,21.15,False,2022
+REST0199,Restaurant_0199,Ahmedabad,Gujarat,Healthy,4.38,14,815.98,21.97,False,2020
+REST0200,Restaurant_0200,Mumbai,Maharashtra,Continental,4.39,13,833.09,25.45,False,2017
+REST0201,Restaurant_0201,Ahmedabad,Gujarat,Continental,3.78,41,726.72,19.45,False,2025
+REST0202,Restaurant_0202,Nashik,Maharashtra,Pizza,3.58,39,658.96,26.45,True,2015
+REST0203,Restaurant_0203,Chennai,Tamil Nadu,North Indian,4.11,38,447.28,16.44,True,2016
+REST0204,Restaurant_0204,Kolkata,West Bengal,Pizza,3.64,34,779.97,21.9,False,2021
+REST0205,Restaurant_0205,Pune,Maharashtra,Burger,3.67,25,549.95,23.82,False,2019
+REST0206,Restaurant_0206,Kolkata,West Bengal,North Indian,3.82,22,629.41,27.62,False,2024
+REST0207,Restaurant_0207,Mumbai,Maharashtra,Continental,4.33,22,353.95,20.18,False,2015
+REST0208,Restaurant_0208,Delhi,Delhi,Chinese,3.38,29,262.86,23.82,False,2022
+REST0209,Restaurant_0209,Chennai,Tamil Nadu,Maharashtrian,3.71,13,842.51,25.22,False,2017
+REST0210,Restaurant_0210,Ahmedabad,Gujarat,Pizza,5.0,42,622.89,25.82,True,2020
+REST0211,Restaurant_0211,Ahmedabad,Gujarat,Desserts,4.93,44,661.18,26.92,False,2019
+REST0212,Restaurant_0212,Nashik,Maharashtra,Healthy,4.59,14,280.23,19.5,False,2016
+REST0213,Restaurant_0213,Ahmedabad,Gujarat,Street Food,4.07,29,502.89,25.95,True,2019
+REST0214,Restaurant_0214,Pune,Maharashtra,North Indian,4.39,23,420.55,27.44,True,2015
+REST0215,Restaurant_0215,Kolkata,West Bengal,Biryani,3.88,24,751.39,21.1,False,2024
+REST0216,Restaurant_0216,Mumbai,Maharashtra,Pizza,2.83,24,541.32,23.99,False,2018
+REST0217,Restaurant_0217,Nashik,Maharashtra,Street Food,3.79,29,480.71,19.2,False,2016
+REST0218,Restaurant_0218,Jaipur,Rajasthan,Pizza,3.84,43,338.71,18.33,False,2025
+REST0219,Restaurant_0219,Hyderabad,Telangana,Maharashtrian,4.06,36,480.13,18.61,False,2021
+REST0220,Restaurant_0220,Pune,Maharashtra,Cafe,4.27,44,467.25,15.67,False,2020
+REST0221,Restaurant_0221,Nashik,Maharashtra,Continental,4.79,20,722.2,22.52,False,2020
+REST0222,Restaurant_0222,Hyderabad,Telangana,Biryani,4.06,39,758.51,26.2,True,2023
+REST0223,Restaurant_0223,Jaipur,Rajasthan,Healthy,3.6,25,477.54,18.73,True,2019
+REST0224,Restaurant_0224,Pune,Maharashtra,Street Food,3.96,24,496.17,15.41,False,2015
+REST0225,Restaurant_0225,Bengaluru,Karnataka,Biryani,4.34,13,835.14,18.68,True,2022
+REST0226,Restaurant_0226,Delhi,Delhi,Continental,4.0,41,476.92,25.04,False,2020
+REST0227,Restaurant_0227,Mumbai,Maharashtra,Pizza,3.69,15,627.17,20.82,False,2016
+REST0228,Restaurant_0228,Delhi,Delhi,Chinese,4.29,27,330.88,24.97,False,2017
+REST0229,Restaurant_0229,Nashik,Maharashtra,Cafe,3.54,44,507.33,17.82,False,2019
+REST0230,Restaurant_0230,Mumbai,Maharashtra,Pizza,3.65,33,394.96,23.35,False,2025
+REST0231,Restaurant_0231,Delhi,Delhi,Pizza,4.24,16,395.75,24.5,True,2023
+REST0232,Restaurant_0232,Pune,Maharashtra,Desserts,3.7,42,390.45,25.52,False,2017
+REST0233,Restaurant_0233,Kolkata,West Bengal,Chinese,3.89,31,534.82,23.89,False,2017
+REST0234,Restaurant_0234,Delhi,Delhi,Biryani,4.06,20,426.49,26.84,True,2015
+REST0235,Restaurant_0235,Chennai,Tamil Nadu,Desserts,4.03,20,740.08,16.64,False,2017
+REST0236,Restaurant_0236,Chennai,Tamil Nadu,Cafe,3.61,40,519.23,22.16,True,2016
+REST0237,Restaurant_0237,Kolkata,West Bengal,Chinese,4.2,31,282.91,20.85,False,2020
+REST0238,Restaurant_0238,Ahmedabad,Gujarat,Continental,3.64,25,513.19,27.99,False,2015
+REST0239,Restaurant_0239,Nashik,Maharashtra,North Indian,4.79,21,309.53,22.14,False,2021
+REST0240,Restaurant_0240,Ahmedabad,Gujarat,Healthy,3.87,40,338.29,23.91,False,2018
+REST0241,Restaurant_0241,Jaipur,Rajasthan,Burger,4.32,23,331.18,26.95,False,2022
+REST0242,Restaurant_0242,Pune,Maharashtra,South Indian,4.38,30,725.68,16.85,True,2025
+REST0243,Restaurant_0243,Mumbai,Maharashtra,Cafe,3.89,14,507.73,19.41,False,2025
+REST0244,Restaurant_0244,Delhi,Delhi,North Indian,3.61,20,250.59,19.2,True,2025
+REST0245,Restaurant_0245,Mumbai,Maharashtra,Biryani,4.38,38,557.03,16.52,False,2021
+REST0246,Restaurant_0246,Jaipur,Rajasthan,Pizza,3.41,37,370.75,22.28,False,2021
+REST0247,Restaurant_0247,Jaipur,Rajasthan,Desserts,3.48,44,680.4,18.99,False,2021
+REST0248,Restaurant_0248,Chennai,Tamil Nadu,Chinese,4.32,15,814.98,17.15,False,2024
+REST0249,Restaurant_0249,Delhi,Delhi,North Indian,3.96,29,352.21,15.28,True,2017
+REST0250,Restaurant_0250,Jaipur,Rajasthan,Cafe,3.73,16,415.88,15.33,True,2019
+REST0251,Restaurant_0251,Chennai,Tamil Nadu,North Indian,3.83,36,677.37,20.08,False,2018
+REST0252,Restaurant_0252,Nashik,Maharashtra,Burger,3.69,16,629.42,22.94,False,2024
+REST0253,Restaurant_0253,Jaipur,Rajasthan,Desserts,5.0,16,747.0,17.76,False,2017
+REST0254,Restaurant_0254,Hyderabad,Telangana,Healthy,4.51,39,639.51,26.83,False,2017
+REST0255,Restaurant_0255,Kolkata,West Bengal,South Indian,3.68,16,364.58,17.73,False,2019
+REST0256,Restaurant_0256,Mumbai,Maharashtra,Healthy,3.91,40,751.21,18.52,False,2019
+REST0257,Restaurant_0257,Pune,Maharashtra,North Indian,4.32,36,346.48,18.95,False,2022
+REST0258,Restaurant_0258,Pune,Maharashtra,North Indian,3.61,30,300.29,17.05,False,2016
+REST0259,Restaurant_0259,Nashik,Maharashtra,Chinese,3.8,16,813.7,27.99,False,2017
+REST0260,Restaurant_0260,Mumbai,Maharashtra,Desserts,3.92,21,600.28,24.32,False,2025
+REST0261,Restaurant_0261,Bengaluru,Karnataka,Chinese,3.65,18,448.69,18.91,True,2022
+REST0262,Restaurant_0262,Kolkata,West Bengal,Cafe,4.54,25,403.83,27.65,True,2018
+REST0263,Restaurant_0263,Mumbai,Maharashtra,South Indian,3.73,18,300.82,23.25,False,2025
+REST0264,Restaurant_0264,Mumbai,Maharashtra,Burger,4.0,18,585.98,25.0,True,2017
+REST0265,Restaurant_0265,Kolkata,West Bengal,Burger,4.1,22,772.18,19.47,True,2022
+REST0266,Restaurant_0266,Nashik,Maharashtra,Maharashtrian,4.76,12,657.95,17.82,False,2017
+REST0267,Restaurant_0267,Mumbai,Maharashtra,Pizza,4.01,41,707.21,20.85,True,2022
+REST0268,Restaurant_0268,Kolkata,West Bengal,South Indian,5.0,39,609.05,20.42,False,2020
+REST0269,Restaurant_0269,Chennai,Tamil Nadu,Desserts,3.89,20,255.93,27.8,False,2016
+REST0270,Restaurant_0270,Nashik,Maharashtra,Healthy,3.95,18,517.06,16.89,True,2020
+REST0271,Restaurant_0271,Nashik,Maharashtra,Healthy,4.47,40,271.47,16.76,True,2019
+REST0272,Restaurant_0272,Chennai,Tamil Nadu,Continental,4.91,14,298.78,23.08,False,2022
+REST0273,Restaurant_0273,Jaipur,Rajasthan,Street Food,3.93,37,355.43,22.3,True,2024
+REST0274,Restaurant_0274,Bengaluru,Karnataka,Desserts,4.61,16,783.63,22.1,True,2023
+REST0275,Restaurant_0275,Chennai,Tamil Nadu,Burger,4.43,14,379.07,20.36,False,2018
+REST0276,Restaurant_0276,Mumbai,Maharashtra,North Indian,3.71,42,521.06,19.69,False,2022
+REST0277,Restaurant_0277,Pune,Maharashtra,Chinese,4.04,30,775.89,16.13,True,2021
+REST0278,Restaurant_0278,Ahmedabad,Gujarat,Biryani,4.03,23,656.87,25.3,False,2020
+REST0279,Restaurant_0279,Chennai,Tamil Nadu,Biryani,3.59,13,329.59,20.8,False,2017
+REST0280,Restaurant_0280,Pune,Maharashtra,Continental,4.12,33,527.4,26.66,False,2020
+REST0281,Restaurant_0281,Jaipur,Rajasthan,North Indian,4.09,30,712.56,21.44,False,2018
+REST0282,Restaurant_0282,Jaipur,Rajasthan,Desserts,4.22,13,516.33,26.75,True,2025
+REST0283,Restaurant_0283,Hyderabad,Telangana,Burger,4.08,35,380.46,27.01,False,2020
+REST0284,Restaurant_0284,Pune,Maharashtra,Biryani,3.75,29,636.11,22.27,False,2019
+REST0285,Restaurant_0285,Bengaluru,Karnataka,Desserts,5.0,40,494.53,25.37,False,2015
+REST0286,Restaurant_0286,Kolkata,West Bengal,Healthy,4.15,36,558.25,16.35,False,2018
+REST0287,Restaurant_0287,Pune,Maharashtra,Street Food,4.63,31,324.98,16.52,False,2025
+REST0288,Restaurant_0288,Hyderabad,Telangana,South Indian,4.25,14,793.03,24.1,False,2022
+REST0289,Restaurant_0289,Bengaluru,Karnataka,Biryani,4.73,18,802.62,15.66,True,2023
+REST0290,Restaurant_0290,Kolkata,West Bengal,Continental,3.7,21,431.95,24.25,False,2022
+REST0291,Restaurant_0291,Bengaluru,Karnataka,Street Food,4.01,43,425.57,18.0,False,2020
+REST0292,Restaurant_0292,Ahmedabad,Gujarat,Pizza,3.85,22,352.36,18.05,False,2025
+REST0293,Restaurant_0293,Hyderabad,Telangana,Pizza,3.79,29,601.5,19.68,True,2018
+REST0294,Restaurant_0294,Mumbai,Maharashtra,Chinese,4.17,41,369.43,27.02,False,2018
+REST0295,Restaurant_0295,Bengaluru,Karnataka,North Indian,3.94,13,618.69,24.24,False,2022
+REST0296,Restaurant_0296,Nashik,Maharashtra,North Indian,3.41,33,817.44,24.77,True,2020
+REST0297,Restaurant_0297,Ahmedabad,Gujarat,North Indian,3.91,41,358.51,25.18,False,2019
+REST0298,Restaurant_0298,Chennai,Tamil Nadu,North Indian,3.88,40,385.54,25.81,False,2021
+REST0299,Restaurant_0299,Bengaluru,Karnataka,Pizza,4.45,28,304.71,17.21,False,2024
+REST0300,Restaurant_0300,Hyderabad,Telangana,Healthy,3.4,24,438.95,27.24,False,2022
+REST0301,Restaurant_0301,Delhi,Delhi,Healthy,3.82,18,778.97,20.16,False,2019
+REST0302,Restaurant_0302,Nashik,Maharashtra,Desserts,3.71,31,259.57,22.3,False,2015
+REST0303,Restaurant_0303,Hyderabad,Telangana,Healthy,4.39,41,631.77,25.53,False,2023
+REST0304,Restaurant_0304,Jaipur,Rajasthan,Healthy,3.8,29,480.41,26.08,False,2024
+REST0305,Restaurant_0305,Bengaluru,Karnataka,Pizza,4.52,33,440.53,21.58,False,2023
+REST0306,Restaurant_0306,Mumbai,Maharashtra,Biryani,4.03,21,353.32,22.08,True,2016
+REST0307,Restaurant_0307,Ahmedabad,Gujarat,Burger,4.27,36,749.64,20.32,False,2024
+REST0308,Restaurant_0308,Pune,Maharashtra,Cafe,4.55,25,743.67,15.64,False,2017
+REST0309,Restaurant_0309,Ahmedabad,Gujarat,Maharashtrian,3.51,23,274.55,23.42,False,2024
+REST0310,Restaurant_0310,Nashik,Maharashtra,Street Food,3.94,20,595.94,23.8,True,2022
+REST0311,Restaurant_0311,Mumbai,Maharashtra,Biryani,4.24,33,498.98,21.15,False,2020
+REST0312,Restaurant_0312,Chennai,Tamil Nadu,Healthy,4.14,12,253.74,15.63,False,2017
+REST0313,Restaurant_0313,Mumbai,Maharashtra,Healthy,3.47,42,433.2,22.36,False,2019
+REST0314,Restaurant_0314,Delhi,Delhi,Healthy,4.36,43,362.81,16.34,False,2016
+REST0315,Restaurant_0315,Delhi,Delhi,South Indian,4.07,43,708.07,20.9,False,2022
+REST0316,Restaurant_0316,Pune,Maharashtra,Chinese,4.11,43,518.39,25.38,False,2025
+REST0317,Restaurant_0317,Mumbai,Maharashtra,Healthy,3.95,39,728.8,17.95,False,2024
+REST0318,Restaurant_0318,Chennai,Tamil Nadu,Street Food,2.62,39,831.29,26.95,True,2022
+REST0319,Restaurant_0319,Jaipur,Rajasthan,Burger,4.3,25,490.83,24.21,False,2025
+REST0320,Restaurant_0320,Bengaluru,Karnataka,South Indian,4.31,17,583.24,18.35,False,2025
+REST0321,Restaurant_0321,Jaipur,Rajasthan,Street Food,3.86,12,833.73,17.99,False,2025
+REST0322,Restaurant_0322,Mumbai,Maharashtra,Cafe,3.38,12,349.77,15.97,False,2015
+REST0323,Restaurant_0323,Pune,Maharashtra,Cafe,3.81,35,282.5,26.36,False,2025
+REST0324,Restaurant_0324,Hyderabad,Telangana,Burger,4.5,18,531.77,15.82,True,2015
+REST0325,Restaurant_0325,Pune,Maharashtra,Healthy,3.87,17,542.72,23.14,False,2019
+REST0326,Restaurant_0326,Pune,Maharashtra,South Indian,4.06,40,807.41,24.77,True,2018
+REST0327,Restaurant_0327,Hyderabad,Telangana,North Indian,3.9,17,523.38,18.32,False,2024
+REST0328,Restaurant_0328,Chennai,Tamil Nadu,North Indian,4.19,17,516.39,19.95,False,2015
+REST0329,Restaurant_0329,Nashik,Maharashtra,Burger,3.46,27,548.87,18.82,False,2025
+REST0330,Restaurant_0330,Kolkata,West Bengal,Continental,3.96,19,517.37,25.42,False,2019
+REST0331,Restaurant_0331,Kolkata,West Bengal,North Indian,4.54,14,789.26,27.94,True,2015
+REST0332,Restaurant_0332,Kolkata,West Bengal,Maharashtrian,3.64,34,620.68,27.62,False,2025
+REST0333,Restaurant_0333,Chennai,Tamil Nadu,Cafe,3.93,29,727.78,15.9,False,2015
+REST0334,Restaurant_0334,Pune,Maharashtra,Burger,4.52,27,342.77,23.81,False,2018
+REST0335,Restaurant_0335,Hyderabad,Telangana,North Indian,4.39,19,775.59,22.6,False,2017
+REST0336,Restaurant_0336,Mumbai,Maharashtra,Continental,4.25,33,832.03,27.09,True,2023
+REST0337,Restaurant_0337,Chennai,Tamil Nadu,Street Food,4.22,30,824.13,22.51,False,2017
+REST0338,Restaurant_0338,Ahmedabad,Gujarat,Burger,4.22,30,839.66,20.95,False,2022
+REST0339,Restaurant_0339,Delhi,Delhi,Street Food,3.95,42,668.4,20.84,False,2015
+REST0340,Restaurant_0340,Chennai,Tamil Nadu,Street Food,4.55,30,652.9,26.1,True,2015
+REST0341,Restaurant_0341,Kolkata,West Bengal,Healthy,3.84,42,290.4,23.74,False,2015
+REST0342,Restaurant_0342,Pune,Maharashtra,Street Food,3.6,40,419.75,15.96,False,2017
+REST0343,Restaurant_0343,Ahmedabad,Gujarat,Desserts,3.43,15,722.23,27.14,False,2020
+REST0344,Restaurant_0344,Ahmedabad,Gujarat,Cafe,3.77,19,466.66,23.82,True,2021
+REST0345,Restaurant_0345,Nashik,Maharashtra,South Indian,3.77,34,622.31,17.02,False,2021
+REST0346,Restaurant_0346,Delhi,Delhi,South Indian,3.73,16,601.89,21.1,True,2016
+REST0347,Restaurant_0347,Nashik,Maharashtra,South Indian,3.52,35,598.43,18.26,True,2019
+REST0348,Restaurant_0348,Bengaluru,Karnataka,Continental,4.22,25,472.26,22.69,True,2020
+REST0349,Restaurant_0349,Delhi,Delhi,Pizza,3.62,22,780.89,22.23,False,2019
+REST0350,Restaurant_0350,Ahmedabad,Gujarat,Healthy,4.3,29,399.37,27.61,False,2022
+REST0351,Restaurant_0351,Delhi,Delhi,Maharashtrian,4.37,21,712.22,15.72,False,2020
+REST0352,Restaurant_0352,Hyderabad,Telangana,Pizza,5.0,28,265.23,20.85,False,2018
+REST0353,Restaurant_0353,Chennai,Tamil Nadu,Desserts,3.85,37,753.04,17.38,False,2017
+REST0354,Restaurant_0354,Delhi,Delhi,Cafe,3.98,29,704.87,15.29,True,2018
+REST0355,Restaurant_0355,Pune,Maharashtra,Continental,3.71,44,837.37,25.12,False,2024
+REST0356,Restaurant_0356,Jaipur,Rajasthan,North Indian,3.52,28,322.47,24.85,True,2022
+REST0357,Restaurant_0357,Ahmedabad,Gujarat,Pizza,3.86,38,732.17,27.14,True,2019
+REST0358,Restaurant_0358,Mumbai,Maharashtra,Chinese,3.7,29,435.42,22.65,False,2019
+REST0359,Restaurant_0359,Bengaluru,Karnataka,Maharashtrian,3.52,39,398.76,18.33,True,2018
+REST0360,Restaurant_0360,Chennai,Tamil Nadu,Desserts,4.16,42,373.02,19.72,True,2020
+REST0361,Restaurant_0361,Delhi,Delhi,Chinese,3.57,41,681.06,22.86,False,2024
+REST0362,Restaurant_0362,Mumbai,Maharashtra,Healthy,4.3,13,815.47,23.17,True,2017
+REST0363,Restaurant_0363,Hyderabad,Telangana,North Indian,4.44,16,641.3,15.55,True,2021
+REST0364,Restaurant_0364,Nashik,Maharashtra,Maharashtrian,3.66,43,409.49,26.84,False,2023
+REST0365,Restaurant_0365,Bengaluru,Karnataka,Continental,4.68,37,489.9,27.04,False,2015
+REST0366,Restaurant_0366,Hyderabad,Telangana,Desserts,4.23,31,394.61,25.38,False,2021
+REST0367,Restaurant_0367,Jaipur,Rajasthan,Cafe,4.02,33,291.87,18.25,False,2021
+REST0368,Restaurant_0368,Nashik,Maharashtra,Continental,3.25,13,710.39,19.53,False,2025
+REST0369,Restaurant_0369,Mumbai,Maharashtra,Maharashtrian,3.28,28,312.68,24.13,True,2019
+REST0370,Restaurant_0370,Hyderabad,Telangana,South Indian,4.76,13,639.58,18.97,True,2023
+REST0371,Restaurant_0371,Jaipur,Rajasthan,Healthy,4.64,32,506.96,20.04,False,2015
+REST0372,Restaurant_0372,Jaipur,Rajasthan,Pizza,4.77,30,293.59,23.69,True,2021
+REST0373,Restaurant_0373,Delhi,Delhi,Continental,4.89,33,430.91,15.44,True,2017
+REST0374,Restaurant_0374,Ahmedabad,Gujarat,Biryani,4.67,34,295.27,16.79,True,2021
+REST0375,Restaurant_0375,Hyderabad,Telangana,Maharashtrian,4.16,44,627.56,15.47,False,2021
+REST0376,Restaurant_0376,Bengaluru,Karnataka,Continental,4.3,29,650.31,18.45,False,2018
+REST0377,Restaurant_0377,Nashik,Maharashtra,Desserts,3.74,38,786.86,21.25,False,2024
+REST0378,Restaurant_0378,Kolkata,West Bengal,Chinese,4.16,26,421.7,25.97,True,2019
+REST0379,Restaurant_0379,Ahmedabad,Gujarat,Street Food,4.39,36,355.7,17.33,False,2017
+REST0380,Restaurant_0380,Bengaluru,Karnataka,Pizza,4.39,21,534.75,19.64,True,2022
+REST0381,Restaurant_0381,Pune,Maharashtra,Desserts,3.99,26,738.65,15.12,False,2020
+REST0382,Restaurant_0382,Pune,Maharashtra,Street Food,3.14,32,589.5,21.02,False,2020
+REST0383,Restaurant_0383,Kolkata,West Bengal,Continental,3.37,43,816.38,15.33,False,2016
+REST0384,Restaurant_0384,Hyderabad,Telangana,Desserts,4.26,41,303.24,19.19,True,2025
+REST0385,Restaurant_0385,Chennai,Tamil Nadu,Desserts,3.82,20,681.56,25.8,False,2018
+REST0386,Restaurant_0386,Ahmedabad,Gujarat,North Indian,4.35,25,647.85,27.17,True,2021
+REST0387,Restaurant_0387,Ahmedabad,Gujarat,Continental,3.5,14,396.05,19.77,False,2016
+REST0388,Restaurant_0388,Mumbai,Maharashtra,Continental,4.66,34,374.75,18.68,False,2015
+REST0389,Restaurant_0389,Chennai,Tamil Nadu,Chinese,3.63,14,479.21,24.86,False,2022
+REST0390,Restaurant_0390,Kolkata,West Bengal,North Indian,4.71,12,443.51,24.07,False,2016
+REST0391,Restaurant_0391,Chennai,Tamil Nadu,Continental,3.35,36,450.99,19.92,False,2022
+REST0392,Restaurant_0392,Ahmedabad,Gujarat,Maharashtrian,4.32,26,683.32,26.77,True,2015
+REST0393,Restaurant_0393,Hyderabad,Telangana,Chinese,3.63,18,304.18,20.9,False,2018
+REST0394,Restaurant_0394,Hyderabad,Telangana,Chinese,4.05,37,699.0,27.17,False,2024
+REST0395,Restaurant_0395,Hyderabad,Telangana,Healthy,4.53,37,549.65,26.49,False,2021
+REST0396,Restaurant_0396,Mumbai,Maharashtra,Healthy,4.46,39,354.39,27.33,False,2018
+REST0397,Restaurant_0397,Pune,Maharashtra,Healthy,3.68,38,651.68,16.41,False,2016
+REST0398,Restaurant_0398,Chennai,Tamil Nadu,Biryani,3.77,29,474.27,18.47,True,2024
+REST0399,Restaurant_0399,Nashik,Maharashtra,Cafe,3.34,43,329.76,19.82,False,2021
+REST0400,Restaurant_0400,Mumbai,Maharashtra,Cafe,3.24,30,602.69,24.66,False,2019
+REST0401,Restaurant_0401,Bengaluru,Karnataka,North Indian,3.67,34,441.96,18.82,False,2023
+REST0402,Restaurant_0402,Pune,Maharashtra,Maharashtrian,3.67,16,420.15,17.69,False,2025
+REST0403,Restaurant_0403,Bengaluru,Karnataka,Desserts,3.37,29,536.67,19.47,False,2022
+REST0404,Restaurant_0404,Mumbai,Maharashtra,Biryani,3.96,21,561.91,19.04,False,2020
+REST0405,Restaurant_0405,Nashik,Maharashtra,Desserts,4.04,38,671.72,25.59,False,2021
+REST0406,Restaurant_0406,Bengaluru,Karnataka,Street Food,4.04,34,545.31,27.87,False,2024
+REST0407,Restaurant_0407,Nashik,Maharashtra,Street Food,3.69,35,570.11,18.95,False,2018
+REST0408,Restaurant_0408,Kolkata,West Bengal,Cafe,3.79,37,592.27,15.67,False,2022
+REST0409,Restaurant_0409,Hyderabad,Telangana,Desserts,3.91,32,806.36,24.38,True,2020
+REST0410,Restaurant_0410,Hyderabad,Telangana,Burger,4.42,14,310.75,21.25,False,2017
+REST0411,Restaurant_0411,Pune,Maharashtra,South Indian,3.75,19,648.04,20.64,True,2017
+REST0412,Restaurant_0412,Nashik,Maharashtra,Burger,3.29,43,272.42,19.57,False,2021
+REST0413,Restaurant_0413,Jaipur,Rajasthan,Cafe,3.91,34,405.47,21.11,False,2016
+REST0414,Restaurant_0414,Ahmedabad,Gujarat,Burger,3.85,43,724.56,16.77,False,2017
+REST0415,Restaurant_0415,Pune,Maharashtra,Continental,3.32,14,466.82,22.96,False,2019
+REST0416,Restaurant_0416,Nashik,Maharashtra,Maharashtrian,3.87,18,266.02,27.09,True,2017
+REST0417,Restaurant_0417,Bengaluru,Karnataka,North Indian,3.65,33,558.0,26.95,True,2018
+REST0418,Restaurant_0418,Kolkata,West Bengal,Street Food,4.01,13,512.64,24.6,False,2018
+REST0419,Restaurant_0419,Chennai,Tamil Nadu,Burger,4.24,14,806.1,20.06,False,2015
+REST0420,Restaurant_0420,Pune,Maharashtra,North Indian,3.81,23,815.33,26.98,False,2018
+REST0421,Restaurant_0421,Hyderabad,Telangana,Desserts,4.28,34,417.28,23.58,False,2022
+REST0422,Restaurant_0422,Mumbai,Maharashtra,Pizza,3.91,43,742.19,21.55,False,2020
+REST0423,Restaurant_0423,Mumbai,Maharashtra,Cafe,3.93,44,558.84,18.69,False,2019
+REST0424,Restaurant_0424,Bengaluru,Karnataka,Cafe,3.91,26,574.1,24.82,True,2022
+REST0425,Restaurant_0425,Pune,Maharashtra,Continental,3.96,36,318.48,25.37,False,2017
+REST0426,Restaurant_0426,Ahmedabad,Gujarat,Continental,3.43,22,751.92,22.27,True,2025
+REST0427,Restaurant_0427,Ahmedabad,Gujarat,Cafe,3.23,35,613.57,18.72,False,2015
+REST0428,Restaurant_0428,Kolkata,West Bengal,South Indian,4.55,41,823.12,20.06,True,2020
+REST0429,Restaurant_0429,Delhi,Delhi,Cafe,4.15,32,719.74,23.1,False,2023
+REST0430,Restaurant_0430,Bengaluru,Karnataka,North Indian,3.81,16,529.97,17.9,False,2023
+REST0431,Restaurant_0431,Kolkata,West Bengal,Burger,4.53,21,764.37,21.12,False,2020
+REST0432,Restaurant_0432,Kolkata,West Bengal,Cafe,5.0,43,440.93,15.55,False,2020
+REST0433,Restaurant_0433,Bengaluru,Karnataka,Street Food,3.37,38,767.79,25.47,False,2024
+REST0434,Restaurant_0434,Bengaluru,Karnataka,Continental,4.03,38,319.51,19.96,True,2019
+REST0435,Restaurant_0435,Jaipur,Rajasthan,South Indian,4.35,13,451.92,20.79,False,2015
+REST0436,Restaurant_0436,Kolkata,West Bengal,Desserts,3.32,24,770.95,26.51,True,2019
+REST0437,Restaurant_0437,Delhi,Delhi,North Indian,3.36,29,264.38,20.15,False,2015
+REST0438,Restaurant_0438,Hyderabad,Telangana,Maharashtrian,4.48,37,771.15,21.18,False,2024
+REST0439,Restaurant_0439,Bengaluru,Karnataka,Pizza,4.03,15,274.05,18.84,False,2017
+REST0440,Restaurant_0440,Bengaluru,Karnataka,Chinese,3.74,36,645.34,25.49,False,2016
+REST0441,Restaurant_0441,Jaipur,Rajasthan,Desserts,3.31,32,632.87,20.67,False,2021
+REST0442,Restaurant_0442,Delhi,Delhi,Continental,4.2,31,284.52,21.26,False,2018
+REST0443,Restaurant_0443,Chennai,Tamil Nadu,Pizza,3.42,40,752.93,21.4,False,2023
+REST0444,Restaurant_0444,Nashik,Maharashtra,Desserts,3.59,37,301.55,23.79,False,2022
+REST0445,Restaurant_0445,Kolkata,West Bengal,Cafe,3.62,35,760.82,22.04,False,2020
+REST0446,Restaurant_0446,Kolkata,West Bengal,Desserts,3.9,28,839.88,20.65,False,2018
+REST0447,Restaurant_0447,Bengaluru,Karnataka,Biryani,3.55,44,653.27,23.51,False,2018
+REST0448,Restaurant_0448,Hyderabad,Telangana,Street Food,3.62,39,808.16,23.29,False,2015
+REST0449,Restaurant_0449,Pune,Maharashtra,Desserts,4.48,21,625.19,24.24,False,2024
+REST0450,Restaurant_0450,Chennai,Tamil Nadu,Street Food,4.13,38,838.63,21.1,True,2017
+REST0451,Restaurant_0451,Bengaluru,Karnataka,Chinese,4.06,30,728.11,27.75,False,2020
+REST0452,Restaurant_0452,Delhi,Delhi,North Indian,4.25,41,657.57,22.48,False,2015
+REST0453,Restaurant_0453,Delhi,Delhi,Desserts,3.57,24,843.35,25.37,True,2020
+REST0454,Restaurant_0454,Pune,Maharashtra,North Indian,4.21,38,540.31,21.06,True,2018
+REST0455,Restaurant_0455,Chennai,Tamil Nadu,Chinese,4.24,20,540.2,19.38,False,2020
+REST0456,Restaurant_0456,Kolkata,West Bengal,Chinese,3.59,42,760.98,21.82,True,2018
+REST0457,Restaurant_0457,Jaipur,Rajasthan,Chinese,4.32,17,654.57,22.5,True,2023
+REST0458,Restaurant_0458,Bengaluru,Karnataka,Street Food,4.16,17,336.53,19.01,True,2025
+REST0459,Restaurant_0459,Hyderabad,Telangana,Street Food,4.17,44,434.78,24.81,False,2022
+REST0460,Restaurant_0460,Chennai,Tamil Nadu,Maharashtrian,4.8,21,600.82,20.56,True,2023
+REST0461,Restaurant_0461,Jaipur,Rajasthan,Desserts,4.11,29,259.6,23.59,False,2020
+REST0462,Restaurant_0462,Pune,Maharashtra,Healthy,3.63,26,556.24,18.75,False,2016
+REST0463,Restaurant_0463,Delhi,Delhi,Street Food,4.11,37,390.36,21.3,False,2018
+REST0464,Restaurant_0464,Ahmedabad,Gujarat,Pizza,4.06,20,392.08,19.58,True,2016
+REST0465,Restaurant_0465,Pune,Maharashtra,Desserts,3.55,23,787.2,20.45,False,2015
+REST0466,Restaurant_0466,Pune,Maharashtra,Burger,3.14,41,419.31,23.79,True,2025
+REST0467,Restaurant_0467,Pune,Maharashtra,Maharashtrian,4.02,42,788.94,17.03,False,2020
+REST0468,Restaurant_0468,Hyderabad,Telangana,Biryani,4.47,17,570.23,18.19,True,2022
+REST0469,Restaurant_0469,Mumbai,Maharashtra,Cafe,4.48,28,806.72,19.68,True,2019
+REST0470,Restaurant_0470,Hyderabad,Telangana,Continental,4.18,27,687.53,18.55,True,2021
+REST0471,Restaurant_0471,Bengaluru,Karnataka,Continental,4.76,28,498.41,17.27,False,2018
+REST0472,Restaurant_0472,Ahmedabad,Gujarat,Pizza,4.13,29,271.11,25.62,True,2021
+REST0473,Restaurant_0473,Hyderabad,Telangana,South Indian,3.96,13,784.99,17.11,True,2020
+REST0474,Restaurant_0474,Nashik,Maharashtra,Street Food,4.14,40,674.4,23.34,True,2016
+REST0475,Restaurant_0475,Mumbai,Maharashtra,North Indian,3.72,20,330.86,20.87,False,2020
+REST0476,Restaurant_0476,Mumbai,Maharashtra,South Indian,3.48,20,811.09,17.12,False,2017
+REST0477,Restaurant_0477,Jaipur,Rajasthan,Street Food,3.61,38,543.17,18.85,False,2021
+REST0478,Restaurant_0478,Mumbai,Maharashtra,Biryani,3.83,43,267.73,16.42,False,2019
+REST0479,Restaurant_0479,Hyderabad,Telangana,Maharashtrian,4.44,41,427.53,16.25,False,2018
+REST0480,Restaurant_0480,Kolkata,West Bengal,Chinese,3.4,21,765.88,19.67,True,2019
+REST0481,Restaurant_0481,Jaipur,Rajasthan,Biryani,3.61,36,501.47,24.82,False,2015
+REST0482,Restaurant_0482,Bengaluru,Karnataka,Biryani,4.41,17,734.67,20.17,False,2025
+REST0483,Restaurant_0483,Bengaluru,Karnataka,Chinese,3.89,25,491.66,22.4,False,2021
+REST0484,Restaurant_0484,Pune,Maharashtra,Desserts,3.96,20,330.37,16.67,False,2015
+REST0485,Restaurant_0485,Delhi,Delhi,Desserts,3.88,19,366.77,26.46,False,2016
+REST0486,Restaurant_0486,Bengaluru,Karnataka,South Indian,4.92,41,778.72,19.3,False,2015
+REST0487,Restaurant_0487,Bengaluru,Karnataka,Continental,4.3,41,358.74,17.46,False,2017
+REST0488,Restaurant_0488,Bengaluru,Karnataka,Maharashtrian,4.16,17,811.27,19.6,False,2025
+REST0489,Restaurant_0489,Nashik,Maharashtra,Desserts,4.14,24,423.12,27.6,True,2022
+REST0490,Restaurant_0490,Chennai,Tamil Nadu,North Indian,4.23,13,832.98,23.19,False,2024
+REST0491,Restaurant_0491,Chennai,Tamil Nadu,Pizza,4.88,39,308.1,16.57,True,2020
+REST0492,Restaurant_0492,Delhi,Delhi,Continental,3.88,21,579.04,17.11,False,2018
+REST0493,Restaurant_0493,Chennai,Tamil Nadu,Street Food,4.13,31,271.35,24.92,True,2019
+REST0494,Restaurant_0494,Hyderabad,Telangana,North Indian,4.06,29,403.96,25.99,False,2018
+REST0495,Restaurant_0495,Mumbai,Maharashtra,Desserts,4.46,18,763.21,16.07,False,2024
+REST0496,Restaurant_0496,Bengaluru,Karnataka,Cafe,4.82,23,362.2,18.82,False,2021
+REST0497,Restaurant_0497,Hyderabad,Telangana,South Indian,3.79,15,784.92,15.61,False,2024
+REST0498,Restaurant_0498,Bengaluru,Karnataka,Street Food,4.25,17,603.88,16.62,False,2017
+REST0499,Restaurant_0499,Mumbai,Maharashtra,Chinese,4.13,39,685.95,16.79,False,2024
+REST0500,Restaurant_0500,Jaipur,Rajasthan,Continental,3.42,24,465.65,20.68,False,2024
