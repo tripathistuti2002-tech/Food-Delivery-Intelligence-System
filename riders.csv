@@ -1,0 +1,1001 @@
+rider_id,rider_name,city,vehicle_type,experience_months,rating,joining_date
+RID0001,Rider_0001,Chennai,Bike,1,3.8,2023-06-10
+RID0002,Rider_0002,Bengaluru,Bike,61,4.37,2024-11-16
+RID0003,Rider_0003,Chennai,Bike,71,3.83,2022-04-11
+RID0004,Rider_0004,Pune,Electric Bike,55,4.18,2023-06-21
+RID0005,Rider_0005,Mumbai,Bike,41,4.04,2023-07-15
+RID0006,Rider_0006,Chennai,Bike,79,4.38,2022-10-16
+RID0007,Rider_0007,Nashik,Bike,4,4.0,2023-03-30
+RID0008,Rider_0008,Ahmedabad,Scooter,80,3.96,2025-03-06
+RID0009,Rider_0009,Bengaluru,Scooter,23,4.58,2024-08-19
+RID0010,Rider_0010,Nashik,Bike,36,4.3,2023-04-23
+RID0011,Rider_0011,Delhi,Bike,23,4.21,2025-05-07
+RID0012,Rider_0012,Kolkata,Bike,84,3.53,2022-06-08
+RID0013,Rider_0013,Jaipur,Scooter,33,4.42,2025-05-17
+RID0014,Rider_0014,Mumbai,Electric Bike,34,4.04,2024-06-05
+RID0015,Rider_0015,Mumbai,Electric Bike,52,4.3,2022-10-22
+RID0016,Rider_0016,Kolkata,Scooter,21,3.55,2025-04-25
+RID0017,Rider_0017,Delhi,Scooter,29,4.3,2022-07-17
+RID0018,Rider_0018,Pune,Bike,18,4.27,2024-03-18
+RID0019,Rider_0019,Mumbai,Scooter,61,4.12,2024-04-07
+RID0020,Rider_0020,Mumbai,Electric Bike,10,3.89,2025-10-26
+RID0021,Rider_0021,Delhi,Electric Bike,56,4.61,2022-11-04
+RID0022,Rider_0022,Bengaluru,Cycle,31,3.94,2025-05-08
+RID0023,Rider_0023,Nashik,Scooter,9,4.52,2022-07-18
+RID0024,Rider_0024,Pune,Bike,82,4.57,2022-12-09
+RID0025,Rider_0025,Delhi,Cycle,29,3.91,2022-02-22
+RID0026,Rider_0026,Hyderabad,Bike,28,4.46,2023-04-06
+RID0027,Rider_0027,Mumbai,Bike,7,4.05,2024-10-14
+RID0028,Rider_0028,Ahmedabad,Electric Bike,78,4.42,2022-10-02
+RID0029,Rider_0029,Ahmedabad,Scooter,77,3.87,2022-04-12
+RID0030,Rider_0030,Pune,Bike,10,4.16,2024-02-20
+RID0031,Rider_0031,Chennai,Scooter,24,4.23,2022-01-08
+RID0032,Rider_0032,Delhi,Scooter,13,4.19,2024-07-01
+RID0033,Rider_0033,Pune,Bike,60,4.33,2024-11-16
+RID0034,Rider_0034,Bengaluru,Scooter,14,3.92,2024-11-15
+RID0035,Rider_0035,Hyderabad,Bike,34,4.01,2022-05-09
+RID0036,Rider_0036,Chennai,Scooter,47,4.45,2024-01-12
+RID0037,Rider_0037,Delhi,Bike,81,4.06,2023-03-27
+RID0038,Rider_0038,Delhi,Scooter,84,4.03,2022-06-21
+RID0039,Rider_0039,Ahmedabad,Bike,36,3.91,2022-08-15
+RID0040,Rider_0040,Mumbai,Scooter,18,4.04,2022-12-17
+RID0041,Rider_0041,Pune,Electric Bike,49,3.84,2024-11-21
+RID0042,Rider_0042,Jaipur,Bike,29,4.46,2023-10-18
+RID0043,Rider_0043,Bengaluru,Scooter,38,4.04,2022-05-04
+RID0044,Rider_0044,Chennai,Bike,72,3.82,2023-01-13
+RID0045,Rider_0045,Pune,Scooter,36,4.13,2022-09-06
+RID0046,Rider_0046,Nashik,Scooter,45,3.71,2022-03-12
+RID0047,Rider_0047,Ahmedabad,Electric Bike,47,3.9,2025-05-11
+RID0048,Rider_0048,Nashik,Electric Bike,29,4.67,2025-05-30
+RID0049,Rider_0049,Nashik,Electric Bike,76,3.82,2022-03-22
+RID0050,Rider_0050,Bengaluru,Bike,36,4.15,2023-12-31
+RID0051,Rider_0051,Delhi,Scooter,51,4.97,2025-04-19
+RID0052,Rider_0052,Jaipur,Electric Bike,62,4.29,2024-04-13
+RID0053,Rider_0053,Chennai,Electric Bike,70,4.02,2023-04-23
+RID0054,Rider_0054,Ahmedabad,Scooter,31,3.5,2022-05-24
+RID0055,Rider_0055,Delhi,Bike,3,4.26,2022-05-11
+RID0056,Rider_0056,Delhi,Scooter,56,3.93,2025-06-28
+RID0057,Rider_0057,Delhi,Scooter,9,4.4,2024-06-15
+RID0058,Rider_0058,Jaipur,Scooter,68,3.96,2025-04-22
+RID0059,Rider_0059,Delhi,Bike,84,4.3,2025-09-27
+RID0060,Rider_0060,Delhi,Bike,5,4.71,2023-07-01
+RID0061,Rider_0061,Chennai,Electric Bike,2,4.43,2024-09-11
+RID0062,Rider_0062,Delhi,Scooter,63,3.74,2022-10-05
+RID0063,Rider_0063,Bengaluru,Electric Bike,60,4.23,2024-08-02
+RID0064,Rider_0064,Hyderabad,Electric Bike,80,4.54,2025-01-17
+RID0065,Rider_0065,Kolkata,Electric Bike,11,3.67,2024-01-20
+RID0066,Rider_0066,Jaipur,Scooter,7,4.79,2024-03-14
+RID0067,Rider_0067,Delhi,Scooter,31,4.25,2023-09-26
+RID0068,Rider_0068,Nashik,Scooter,7,4.4,2025-03-10
+RID0069,Rider_0069,Nashik,Bike,76,4.08,2023-12-11
+RID0070,Rider_0070,Mumbai,Scooter,52,4.22,2023-11-06
+RID0071,Rider_0071,Bengaluru,Scooter,57,3.89,2023-06-17
+RID0072,Rider_0072,Chennai,Bike,57,4.74,2025-06-01
+RID0073,Rider_0073,Bengaluru,Scooter,44,4.83,2022-05-06
+RID0074,Rider_0074,Mumbai,Scooter,39,4.95,2024-09-29
+RID0075,Rider_0075,Ahmedabad,Scooter,19,3.58,2023-08-19
+RID0076,Rider_0076,Jaipur,Electric Bike,79,4.32,2023-05-09
+RID0077,Rider_0077,Bengaluru,Scooter,47,4.35,2023-09-05
+RID0078,Rider_0078,Bengaluru,Electric Bike,11,3.95,2024-11-22
+RID0079,Rider_0079,Jaipur,Bike,15,4.33,2023-05-09
+RID0080,Rider_0080,Pune,Scooter,10,3.7,2023-03-27
+RID0081,Rider_0081,Pune,Bike,76,4.72,2025-10-21
+RID0082,Rider_0082,Ahmedabad,Scooter,1,3.66,2023-08-25
+RID0083,Rider_0083,Mumbai,Scooter,78,4.29,2025-01-28
+RID0084,Rider_0084,Kolkata,Electric Bike,70,4.48,2023-07-14
+RID0085,Rider_0085,Delhi,Scooter,12,3.99,2025-09-29
+RID0086,Rider_0086,Delhi,Scooter,8,4.68,2023-08-09
+RID0087,Rider_0087,Nashik,Bike,79,3.56,2023-05-25
+RID0088,Rider_0088,Kolkata,Scooter,51,4.19,2024-10-12
+RID0089,Rider_0089,Bengaluru,Bike,78,3.61,2025-02-16
+RID0090,Rider_0090,Ahmedabad,Scooter,79,3.93,2022-12-10
+RID0091,Rider_0091,Mumbai,Bike,1,4.03,2025-08-06
+RID0092,Rider_0092,Mumbai,Bike,5,4.01,2023-03-29
+RID0093,Rider_0093,Hyderabad,Scooter,67,4.64,2025-06-07
+RID0094,Rider_0094,Hyderabad,Scooter,10,3.79,2023-12-19
+RID0095,Rider_0095,Nashik,Electric Bike,70,3.66,2024-03-12
+RID0096,Rider_0096,Delhi,Electric Bike,74,4.05,2023-01-23
+RID0097,Rider_0097,Delhi,Scooter,41,4.24,2022-08-17
+RID0098,Rider_0098,Kolkata,Scooter,24,4.38,2022-07-06
+RID0099,Rider_0099,Delhi,Bike,84,4.6,2022-06-08
+RID0100,Rider_0100,Kolkata,Scooter,36,3.45,2024-09-11
+RID0101,Rider_0101,Delhi,Electric Bike,21,4.79,2024-05-08
+RID0102,Rider_0102,Delhi,Electric Bike,49,3.91,2024-04-16
+RID0103,Rider_0103,Nashik,Scooter,29,4.1,2025-07-20
+RID0104,Rider_0104,Kolkata,Electric Bike,61,4.21,2025-08-17
+RID0105,Rider_0105,Pune,Scooter,83,3.44,2023-11-13
+RID0106,Rider_0106,Pune,Bike,16,4.05,2024-11-05
+RID0107,Rider_0107,Delhi,Scooter,21,4.55,2022-04-22
+RID0108,Rider_0108,Hyderabad,Scooter,74,4.42,2024-03-11
+RID0109,Rider_0109,Chennai,Bike,71,4.02,2023-08-28
+RID0110,Rider_0110,Chennai,Scooter,66,4.27,2023-01-09
+RID0111,Rider_0111,Jaipur,Cycle,13,4.36,2023-06-15
+RID0112,Rider_0112,Hyderabad,Scooter,8,4.11,2022-10-07
+RID0113,Rider_0113,Kolkata,Bike,26,4.37,2023-12-19
+RID0114,Rider_0114,Nashik,Bike,10,3.92,2024-01-03
+RID0115,Rider_0115,Bengaluru,Bike,41,3.87,2022-06-16
+RID0116,Rider_0116,Nashik,Bike,60,4.1,2023-10-07
+RID0117,Rider_0117,Nashik,Bike,61,3.35,2023-03-21
+RID0118,Rider_0118,Hyderabad,Scooter,40,4.44,2023-07-22
+RID0119,Rider_0119,Ahmedabad,Scooter,31,4.23,2025-06-07
+RID0120,Rider_0120,Bengaluru,Scooter,39,4.12,2023-09-11
+RID0121,Rider_0121,Pune,Scooter,60,4.48,2024-07-04
+RID0122,Rider_0122,Bengaluru,Bike,19,4.34,2022-10-25
+RID0123,Rider_0123,Mumbai,Electric Bike,1,4.57,2025-09-08
+RID0124,Rider_0124,Delhi,Cycle,60,4.75,2023-08-12
+RID0125,Rider_0125,Bengaluru,Bike,54,4.32,2023-03-16
+RID0126,Rider_0126,Nashik,Bike,10,3.95,2022-02-24
+RID0127,Rider_0127,Chennai,Electric Bike,51,4.45,2025-04-02
+RID0128,Rider_0128,Bengaluru,Scooter,32,3.95,2024-02-24
+RID0129,Rider_0129,Bengaluru,Cycle,77,3.93,2022-07-21
+RID0130,Rider_0130,Hyderabad,Bike,61,4.1,2024-02-19
+RID0131,Rider_0131,Pune,Scooter,41,4.61,2023-01-10
+RID0132,Rider_0132,Chennai,Scooter,83,4.46,2024-07-22
+RID0133,Rider_0133,Pune,Scooter,59,4.51,2022-09-06
+RID0134,Rider_0134,Chennai,Bike,18,4.24,2024-09-26
+RID0135,Rider_0135,Ahmedabad,Scooter,53,4.4,2022-09-07
+RID0136,Rider_0136,Kolkata,Scooter,54,4.41,2024-08-01
+RID0137,Rider_0137,Pune,Bike,68,3.96,2023-02-12
+RID0138,Rider_0138,Ahmedabad,Electric Bike,6,4.41,2025-01-30
+RID0139,Rider_0139,Delhi,Bike,76,4.2,2024-01-15
+RID0140,Rider_0140,Ahmedabad,Bike,23,4.06,2022-07-06
+RID0141,Rider_0141,Delhi,Bike,43,4.08,2025-05-01
+RID0142,Rider_0142,Delhi,Scooter,9,4.01,2025-05-25
+RID0143,Rider_0143,Delhi,Bike,14,4.1,2023-03-29
+RID0144,Rider_0144,Pune,Cycle,70,4.2,2023-06-28
+RID0145,Rider_0145,Delhi,Scooter,63,4.43,2022-01-15
+RID0146,Rider_0146,Kolkata,Electric Bike,36,4.73,2024-07-22
+RID0147,Rider_0147,Jaipur,Bike,7,4.4,2023-09-24
+RID0148,Rider_0148,Chennai,Scooter,75,4.24,2022-06-18
+RID0149,Rider_0149,Hyderabad,Electric Bike,15,3.5,2024-06-30
+RID0150,Rider_0150,Bengaluru,Cycle,4,5.0,2022-11-11
+RID0151,Rider_0151,Jaipur,Scooter,20,3.95,2022-11-24
+RID0152,Rider_0152,Jaipur,Electric Bike,59,3.96,2025-07-27
+RID0153,Rider_0153,Bengaluru,Bike,25,4.64,2024-11-12
+RID0154,Rider_0154,Ahmedabad,Bike,44,3.81,2022-07-12
+RID0155,Rider_0155,Jaipur,Scooter,10,4.33,2024-03-10
+RID0156,Rider_0156,Delhi,Bike,59,4.04,2023-10-14
+RID0157,Rider_0157,Chennai,Electric Bike,82,4.11,2022-07-22
+RID0158,Rider_0158,Nashik,Bike,82,4.22,2022-05-13
+RID0159,Rider_0159,Kolkata,Bike,77,3.78,2025-04-30
+RID0160,Rider_0160,Kolkata,Bike,82,4.16,2022-05-11
+RID0161,Rider_0161,Nashik,Scooter,71,4.56,2024-04-19
+RID0162,Rider_0162,Nashik,Bike,70,4.17,2025-10-23
+RID0163,Rider_0163,Ahmedabad,Electric Bike,64,5.0,2023-06-26
+RID0164,Rider_0164,Ahmedabad,Electric Bike,18,4.23,2024-06-13
+RID0165,Rider_0165,Bengaluru,Scooter,16,3.78,2023-09-14
+RID0166,Rider_0166,Ahmedabad,Bike,64,4.02,2024-06-09
+RID0167,Rider_0167,Hyderabad,Bike,24,3.52,2023-01-24
+RID0168,Rider_0168,Bengaluru,Bike,81,4.58,2023-01-15
+RID0169,Rider_0169,Nashik,Bike,57,4.76,2024-02-29
+RID0170,Rider_0170,Delhi,Scooter,30,4.5,2022-08-01
+RID0171,Rider_0171,Kolkata,Scooter,45,3.91,2024-02-28
+RID0172,Rider_0172,Kolkata,Bike,30,3.89,2024-05-09
+RID0173,Rider_0173,Kolkata,Electric Bike,20,4.46,2025-10-05
+RID0174,Rider_0174,Jaipur,Scooter,41,4.02,2022-12-15
+RID0175,Rider_0175,Jaipur,Scooter,51,3.9,2022-05-31
+RID0176,Rider_0176,Nashik,Scooter,59,3.86,2023-01-15
+RID0177,Rider_0177,Jaipur,Electric Bike,30,4.85,2025-01-26
+RID0178,Rider_0178,Pune,Scooter,21,4.04,2023-08-12
+RID0179,Rider_0179,Delhi,Bike,13,4.49,2022-08-20
+RID0180,Rider_0180,Ahmedabad,Scooter,14,4.39,2022-11-12
+RID0181,Rider_0181,Jaipur,Scooter,49,3.9,2025-01-26
+RID0182,Rider_0182,Bengaluru,Bike,25,4.21,2025-08-08
+RID0183,Rider_0183,Jaipur,Electric Bike,52,3.85,2022-07-31
+RID0184,Rider_0184,Ahmedabad,Bike,55,4.71,2024-03-20
+RID0185,Rider_0185,Chennai,Scooter,70,3.88,2025-10-07
+RID0186,Rider_0186,Hyderabad,Cycle,4,4.33,2022-04-06
+RID0187,Rider_0187,Chennai,Bike,76,4.03,2022-08-13
+RID0188,Rider_0188,Chennai,Scooter,78,3.88,2023-11-07
+RID0189,Rider_0189,Bengaluru,Bike,39,4.58,2022-04-07
+RID0190,Rider_0190,Chennai,Electric Bike,47,4.02,2024-02-25
+RID0191,Rider_0191,Chennai,Scooter,78,3.56,2024-08-21
+RID0192,Rider_0192,Jaipur,Electric Bike,9,4.35,2023-05-18
+RID0193,Rider_0193,Mumbai,Bike,81,3.95,2025-07-07
+RID0194,Rider_0194,Kolkata,Scooter,61,4.26,2025-05-08
+RID0195,Rider_0195,Pune,Scooter,60,4.5,2024-10-07
+RID0196,Rider_0196,Bengaluru,Scooter,25,4.32,2023-12-31
+RID0197,Rider_0197,Jaipur,Electric Bike,84,4.51,2022-05-26
+RID0198,Rider_0198,Kolkata,Electric Bike,65,3.75,2022-12-01
+RID0199,Rider_0199,Bengaluru,Scooter,80,4.62,2025-09-19
+RID0200,Rider_0200,Kolkata,Bike,74,4.1,2024-01-28
+RID0201,Rider_0201,Nashik,Bike,57,3.7,2023-08-30
+RID0202,Rider_0202,Hyderabad,Bike,43,3.34,2024-10-09
+RID0203,Rider_0203,Ahmedabad,Bike,33,4.09,2022-12-02
+RID0204,Rider_0204,Bengaluru,Scooter,16,3.92,2023-03-09
+RID0205,Rider_0205,Hyderabad,Bike,4,3.93,2023-06-25
+RID0206,Rider_0206,Nashik,Bike,40,4.32,2025-05-06
+RID0207,Rider_0207,Mumbai,Bike,50,4.8,2023-10-16
+RID0208,Rider_0208,Mumbai,Bike,48,3.88,2022-03-21
+RID0209,Rider_0209,Pune,Bike,40,4.23,2023-10-20
+RID0210,Rider_0210,Mumbai,Bike,31,4.0,2023-02-21
+RID0211,Rider_0211,Ahmedabad,Scooter,35,3.85,2023-10-24
+RID0212,Rider_0212,Chennai,Bike,65,3.84,2025-07-22
+RID0213,Rider_0213,Mumbai,Bike,79,4.77,2023-03-27
+RID0214,Rider_0214,Hyderabad,Scooter,23,4.2,2023-01-10
+RID0215,Rider_0215,Jaipur,Scooter,55,4.13,2023-10-28
+RID0216,Rider_0216,Chennai,Bike,71,3.96,2022-04-17
+RID0217,Rider_0217,Ahmedabad,Cycle,34,4.22,2022-10-19
+RID0218,Rider_0218,Bengaluru,Bike,37,3.98,2022-03-05
+RID0219,Rider_0219,Nashik,Electric Bike,47,4.88,2025-06-20
+RID0220,Rider_0220,Hyderabad,Electric Bike,50,4.29,2024-11-21
+RID0221,Rider_0221,Nashik,Cycle,78,4.25,2022-08-14
+RID0222,Rider_0222,Delhi,Electric Bike,5,4.24,2023-04-16
+RID0223,Rider_0223,Ahmedabad,Electric Bike,70,4.66,2022-06-05
+RID0224,Rider_0224,Chennai,Bike,18,4.19,2024-12-06
+RID0225,Rider_0225,Kolkata,Bike,31,4.03,2022-07-03
+RID0226,Rider_0226,Pune,Scooter,37,4.26,2024-07-01
+RID0227,Rider_0227,Ahmedabad,Scooter,43,4.48,2024-03-14
+RID0228,Rider_0228,Delhi,Scooter,63,4.61,2024-11-16
+RID0229,Rider_0229,Bengaluru,Bike,15,4.28,2025-04-08
+RID0230,Rider_0230,Kolkata,Bike,82,4.28,2025-07-08
+RID0231,Rider_0231,Ahmedabad,Scooter,71,4.55,2023-04-09
+RID0232,Rider_0232,Ahmedabad,Scooter,7,3.24,2025-02-14
+RID0233,Rider_0233,Nashik,Bike,48,4.23,2022-09-01
+RID0234,Rider_0234,Bengaluru,Bike,79,4.0,2022-07-31
+RID0235,Rider_0235,Mumbai,Electric Bike,4,4.22,2025-05-22
+RID0236,Rider_0236,Chennai,Electric Bike,26,4.32,2025-06-23
+RID0237,Rider_0237,Hyderabad,Bike,39,4.64,2024-08-01
+RID0238,Rider_0238,Hyderabad,Scooter,83,3.72,2023-04-15
+RID0239,Rider_0239,Kolkata,Bike,47,3.95,2023-08-06
+RID0240,Rider_0240,Pune,Scooter,4,3.89,2025-01-31
+RID0241,Rider_0241,Delhi,Scooter,54,3.99,2022-11-18
+RID0242,Rider_0242,Delhi,Scooter,43,3.72,2023-12-31
+RID0243,Rider_0243,Pune,Bike,50,4.95,2023-07-05
+RID0244,Rider_0244,Kolkata,Scooter,66,4.5,2022-09-03
+RID0245,Rider_0245,Jaipur,Scooter,9,3.93,2024-03-16
+RID0246,Rider_0246,Nashik,Bike,30,4.21,2024-08-23
+RID0247,Rider_0247,Nashik,Scooter,12,4.05,2022-11-22
+RID0248,Rider_0248,Mumbai,Scooter,82,4.25,2024-07-25
+RID0249,Rider_0249,Bengaluru,Cycle,78,3.93,2025-07-08
+RID0250,Rider_0250,Delhi,Scooter,78,3.67,2025-06-25
+RID0251,Rider_0251,Chennai,Electric Bike,22,4.0,2025-07-01
+RID0252,Rider_0252,Nashik,Scooter,28,4.68,2023-07-29
+RID0253,Rider_0253,Bengaluru,Bike,40,3.68,2024-08-15
+RID0254,Rider_0254,Delhi,Bike,1,4.58,2024-10-24
+RID0255,Rider_0255,Kolkata,Electric Bike,73,4.4,2025-09-24
+RID0256,Rider_0256,Jaipur,Scooter,15,4.06,2023-12-27
+RID0257,Rider_0257,Kolkata,Electric Bike,58,4.46,2025-03-27
+RID0258,Rider_0258,Kolkata,Scooter,3,4.27,2024-02-10
+RID0259,Rider_0259,Nashik,Bike,12,3.45,2025-02-24
+RID0260,Rider_0260,Jaipur,Scooter,58,4.06,2023-04-26
+RID0261,Rider_0261,Jaipur,Bike,6,4.07,2022-04-14
+RID0262,Rider_0262,Ahmedabad,Scooter,12,4.71,2023-05-21
+RID0263,Rider_0263,Hyderabad,Scooter,18,4.06,2023-04-15
+RID0264,Rider_0264,Pune,Scooter,41,4.13,2025-01-28
+RID0265,Rider_0265,Ahmedabad,Scooter,19,3.79,2024-08-26
+RID0266,Rider_0266,Ahmedabad,Bike,16,4.18,2024-06-07
+RID0267,Rider_0267,Kolkata,Scooter,16,3.78,2022-09-23
+RID0268,Rider_0268,Mumbai,Bike,73,4.58,2024-08-18
+RID0269,Rider_0269,Nashik,Scooter,69,4.05,2024-08-13
+RID0270,Rider_0270,Ahmedabad,Bike,25,3.78,2025-07-27
+RID0271,Rider_0271,Kolkata,Bike,55,4.63,2023-01-09
+RID0272,Rider_0272,Delhi,Electric Bike,59,3.74,2024-08-23
+RID0273,Rider_0273,Pune,Bike,21,4.29,2022-04-17
+RID0274,Rider_0274,Kolkata,Scooter,50,3.68,2024-10-25
+RID0275,Rider_0275,Hyderabad,Scooter,5,4.3,2025-02-12
+RID0276,Rider_0276,Pune,Scooter,32,4.57,2024-12-18
+RID0277,Rider_0277,Pune,Scooter,51,3.97,2023-09-25
+RID0278,Rider_0278,Mumbai,Scooter,64,3.79,2023-08-24
+RID0279,Rider_0279,Bengaluru,Electric Bike,32,3.8,2022-02-18
+RID0280,Rider_0280,Mumbai,Bike,10,4.18,2023-10-07
+RID0281,Rider_0281,Mumbai,Bike,60,4.87,2024-10-04
+RID0282,Rider_0282,Hyderabad,Scooter,60,4.57,2025-10-02
+RID0283,Rider_0283,Pune,Scooter,9,4.61,2022-05-31
+RID0284,Rider_0284,Mumbai,Bike,16,3.83,2024-02-23
+RID0285,Rider_0285,Hyderabad,Scooter,24,4.58,2022-12-12
+RID0286,Rider_0286,Pune,Scooter,7,4.55,2023-06-11
+RID0287,Rider_0287,Bengaluru,Electric Bike,66,4.31,2025-01-02
+RID0288,Rider_0288,Jaipur,Bike,82,3.98,2022-03-23
+RID0289,Rider_0289,Delhi,Bike,71,4.54,2022-03-19
+RID0290,Rider_0290,Ahmedabad,Bike,15,3.96,2022-10-29
+RID0291,Rider_0291,Delhi,Cycle,23,4.43,2022-12-21
+RID0292,Rider_0292,Chennai,Bike,23,4.07,2024-12-25
+RID0293,Rider_0293,Mumbai,Bike,39,3.86,2023-01-17
+RID0294,Rider_0294,Ahmedabad,Scooter,1,4.06,2025-07-21
+RID0295,Rider_0295,Bengaluru,Bike,19,4.89,2025-09-28
+RID0296,Rider_0296,Hyderabad,Scooter,57,3.79,2025-01-03
+RID0297,Rider_0297,Bengaluru,Bike,56,4.55,2023-10-31
+RID0298,Rider_0298,Ahmedabad,Scooter,64,4.49,2025-01-19
+RID0299,Rider_0299,Kolkata,Bike,36,4.14,2022-08-17
+RID0300,Rider_0300,Chennai,Scooter,2,4.01,2025-05-11
+RID0301,Rider_0301,Hyderabad,Bike,83,3.76,2023-04-14
+RID0302,Rider_0302,Pune,Bike,44,4.65,2023-09-15
+RID0303,Rider_0303,Jaipur,Electric Bike,77,3.78,2025-06-11
+RID0304,Rider_0304,Kolkata,Electric Bike,72,3.22,2022-07-15
+RID0305,Rider_0305,Chennai,Scooter,11,4.31,2022-05-21
+RID0306,Rider_0306,Nashik,Scooter,67,3.73,2024-05-17
+RID0307,Rider_0307,Pune,Scooter,55,4.16,2025-10-07
+RID0308,Rider_0308,Bengaluru,Scooter,68,3.73,2025-06-26
+RID0309,Rider_0309,Nashik,Scooter,60,4.0,2025-10-14
+RID0310,Rider_0310,Pune,Scooter,6,4.22,2023-09-16
+RID0311,Rider_0311,Hyderabad,Scooter,9,4.3,2024-05-11
+RID0312,Rider_0312,Ahmedabad,Scooter,24,4.67,2025-02-17
+RID0313,Rider_0313,Chennai,Scooter,18,4.2,2022-09-14
+RID0314,Rider_0314,Bengaluru,Bike,44,4.24,2025-05-10
+RID0315,Rider_0315,Hyderabad,Electric Bike,84,4.12,2025-03-25
+RID0316,Rider_0316,Delhi,Scooter,43,4.52,2022-04-22
+RID0317,Rider_0317,Bengaluru,Scooter,29,3.8,2023-11-04
+RID0318,Rider_0318,Pune,Scooter,64,4.05,2023-08-21
+RID0319,Rider_0319,Kolkata,Scooter,41,4.2,2025-01-24
+RID0320,Rider_0320,Pune,Scooter,78,3.88,2023-09-28
+RID0321,Rider_0321,Ahmedabad,Scooter,37,4.69,2025-07-27
+RID0322,Rider_0322,Ahmedabad,Bike,61,4.31,2023-08-29
+RID0323,Rider_0323,Nashik,Electric Bike,7,3.77,2023-11-08
+RID0324,Rider_0324,Nashik,Bike,41,4.34,2023-01-05
+RID0325,Rider_0325,Nashik,Cycle,37,4.66,2025-03-29
+RID0326,Rider_0326,Chennai,Cycle,50,3.95,2023-11-16
+RID0327,Rider_0327,Pune,Electric Bike,65,4.68,2023-11-21
+RID0328,Rider_0328,Jaipur,Bike,1,4.29,2024-10-09
+RID0329,Rider_0329,Nashik,Bike,26,4.27,2024-12-07
+RID0330,Rider_0330,Bengaluru,Scooter,38,4.62,2024-08-09
+RID0331,Rider_0331,Hyderabad,Bike,55,4.27,2022-08-16
+RID0332,Rider_0332,Pune,Electric Bike,10,4.34,2025-07-25
+RID0333,Rider_0333,Hyderabad,Scooter,59,4.23,2025-03-02
+RID0334,Rider_0334,Hyderabad,Electric Bike,62,3.59,2024-10-26
+RID0335,Rider_0335,Jaipur,Cycle,46,4.34,2024-02-14
+RID0336,Rider_0336,Bengaluru,Electric Bike,66,4.29,2024-11-22
+RID0337,Rider_0337,Mumbai,Bike,44,4.07,2024-09-17
+RID0338,Rider_0338,Kolkata,Cycle,84,3.31,2023-02-10
+RID0339,Rider_0339,Ahmedabad,Bike,5,4.42,2023-10-20
+RID0340,Rider_0340,Nashik,Scooter,39,3.9,2022-02-13
+RID0341,Rider_0341,Ahmedabad,Scooter,61,3.81,2022-01-06
+RID0342,Rider_0342,Bengaluru,Bike,8,3.77,2023-12-20
+RID0343,Rider_0343,Kolkata,Scooter,57,3.51,2024-11-19
+RID0344,Rider_0344,Nashik,Scooter,12,4.36,2024-12-26
+RID0345,Rider_0345,Jaipur,Scooter,51,5.0,2025-02-26
+RID0346,Rider_0346,Chennai,Scooter,77,4.0,2023-07-12
+RID0347,Rider_0347,Bengaluru,Bike,21,4.49,2024-01-29
+RID0348,Rider_0348,Mumbai,Scooter,17,4.17,2025-02-14
+RID0349,Rider_0349,Hyderabad,Scooter,52,4.3,2022-02-16
+RID0350,Rider_0350,Chennai,Bike,31,4.18,2024-05-18
+RID0351,Rider_0351,Nashik,Scooter,67,4.47,2023-07-02
+RID0352,Rider_0352,Delhi,Scooter,12,3.78,2023-04-10
+RID0353,Rider_0353,Ahmedabad,Electric Bike,67,4.23,2024-03-10
+RID0354,Rider_0354,Ahmedabad,Cycle,69,4.6,2023-04-25
+RID0355,Rider_0355,Delhi,Scooter,63,4.45,2024-04-07
+RID0356,Rider_0356,Ahmedabad,Scooter,26,4.31,2024-08-13
+RID0357,Rider_0357,Jaipur,Scooter,61,4.23,2023-12-16
+RID0358,Rider_0358,Kolkata,Scooter,32,4.07,2024-03-17
+RID0359,Rider_0359,Ahmedabad,Scooter,36,4.08,2023-07-08
+RID0360,Rider_0360,Kolkata,Bike,63,3.66,2022-04-04
+RID0361,Rider_0361,Nashik,Bike,78,4.38,2023-04-20
+RID0362,Rider_0362,Kolkata,Scooter,51,4.68,2024-02-13
+RID0363,Rider_0363,Mumbai,Bike,83,4.3,2023-05-23
+RID0364,Rider_0364,Bengaluru,Electric Bike,51,4.21,2022-03-02
+RID0365,Rider_0365,Bengaluru,Bike,71,4.41,2023-12-16
+RID0366,Rider_0366,Nashik,Scooter,5,3.46,2024-02-05
+RID0367,Rider_0367,Pune,Bike,17,4.02,2025-05-11
+RID0368,Rider_0368,Bengaluru,Scooter,19,4.17,2025-07-22
+RID0369,Rider_0369,Kolkata,Bike,27,3.6,2024-03-23
+RID0370,Rider_0370,Chennai,Scooter,24,4.26,2022-05-09
+RID0371,Rider_0371,Pune,Electric Bike,59,3.55,2025-01-10
+RID0372,Rider_0372,Ahmedabad,Scooter,84,4.44,2023-11-09
+RID0373,Rider_0373,Pune,Bike,15,4.28,2024-04-15
+RID0374,Rider_0374,Pune,Scooter,19,4.13,2024-12-20
+RID0375,Rider_0375,Jaipur,Scooter,78,4.47,2024-06-09
+RID0376,Rider_0376,Delhi,Scooter,32,4.25,2023-08-24
+RID0377,Rider_0377,Chennai,Electric Bike,59,4.37,2025-03-29
+RID0378,Rider_0378,Pune,Electric Bike,17,4.3,2023-05-19
+RID0379,Rider_0379,Mumbai,Electric Bike,76,3.9,2024-06-27
+RID0380,Rider_0380,Bengaluru,Scooter,40,4.75,2024-03-19
+RID0381,Rider_0381,Hyderabad,Electric Bike,74,4.64,2025-02-20
+RID0382,Rider_0382,Kolkata,Scooter,1,4.35,2025-04-11
+RID0383,Rider_0383,Hyderabad,Bike,46,4.25,2022-11-23
+RID0384,Rider_0384,Nashik,Scooter,68,4.46,2025-04-28
+RID0385,Rider_0385,Bengaluru,Scooter,12,4.64,2024-04-03
+RID0386,Rider_0386,Hyderabad,Scooter,75,4.87,2023-01-14
+RID0387,Rider_0387,Pune,Electric Bike,66,4.01,2024-05-10
+RID0388,Rider_0388,Jaipur,Electric Bike,42,4.57,2025-09-15
+RID0389,Rider_0389,Kolkata,Scooter,77,4.17,2024-05-13
+RID0390,Rider_0390,Chennai,Scooter,71,3.64,2022-08-16
+RID0391,Rider_0391,Jaipur,Bike,16,4.49,2023-11-25
+RID0392,Rider_0392,Ahmedabad,Bike,1,4.71,2022-10-24
+RID0393,Rider_0393,Delhi,Bike,21,4.54,2023-01-02
+RID0394,Rider_0394,Jaipur,Bike,37,4.14,2024-09-07
+RID0395,Rider_0395,Bengaluru,Electric Bike,58,4.34,2022-06-10
+RID0396,Rider_0396,Kolkata,Scooter,15,4.44,2025-04-28
+RID0397,Rider_0397,Delhi,Scooter,25,4.4,2025-06-19
+RID0398,Rider_0398,Delhi,Bike,33,4.63,2022-09-17
+RID0399,Rider_0399,Kolkata,Scooter,45,4.53,2023-03-14
+RID0400,Rider_0400,Chennai,Scooter,36,4.0,2023-04-01
+RID0401,Rider_0401,Nashik,Bike,37,4.21,2022-03-12
+RID0402,Rider_0402,Kolkata,Bike,58,4.02,2022-04-19
+RID0403,Rider_0403,Delhi,Scooter,57,4.26,2024-11-06
+RID0404,Rider_0404,Jaipur,Bike,68,3.55,2023-10-07
+RID0405,Rider_0405,Nashik,Scooter,81,4.87,2022-11-18
+RID0406,Rider_0406,Chennai,Cycle,80,3.93,2023-12-25
+RID0407,Rider_0407,Bengaluru,Bike,73,4.02,2022-12-10
+RID0408,Rider_0408,Jaipur,Bike,26,4.23,2024-04-06
+RID0409,Rider_0409,Kolkata,Scooter,57,3.72,2022-09-06
+RID0410,Rider_0410,Hyderabad,Bike,58,4.08,2022-09-20
+RID0411,Rider_0411,Delhi,Scooter,58,4.26,2025-03-16
+RID0412,Rider_0412,Ahmedabad,Bike,71,4.78,2023-01-23
+RID0413,Rider_0413,Kolkata,Bike,66,4.25,2023-02-08
+RID0414,Rider_0414,Kolkata,Scooter,34,4.06,2024-11-23
+RID0415,Rider_0415,Ahmedabad,Electric Bike,19,3.81,2023-07-22
+RID0416,Rider_0416,Pune,Scooter,48,4.95,2022-06-03
+RID0417,Rider_0417,Hyderabad,Bike,50,4.23,2024-12-13
+RID0418,Rider_0418,Chennai,Bike,58,4.23,2022-01-06
+RID0419,Rider_0419,Bengaluru,Bike,5,3.72,2023-09-16
+RID0420,Rider_0420,Ahmedabad,Bike,7,4.38,2023-06-30
+RID0421,Rider_0421,Bengaluru,Scooter,62,3.99,2024-07-16
+RID0422,Rider_0422,Kolkata,Electric Bike,53,4.72,2024-03-21
+RID0423,Rider_0423,Delhi,Electric Bike,62,4.36,2024-03-25
+RID0424,Rider_0424,Chennai,Scooter,46,4.24,2025-06-02
+RID0425,Rider_0425,Pune,Electric Bike,70,3.74,2024-04-13
+RID0426,Rider_0426,Ahmedabad,Scooter,26,4.17,2022-02-25
+RID0427,Rider_0427,Bengaluru,Cycle,45,4.13,2022-03-24
+RID0428,Rider_0428,Nashik,Electric Bike,84,4.24,2023-04-13
+RID0429,Rider_0429,Nashik,Scooter,82,3.51,2022-01-19
+RID0430,Rider_0430,Mumbai,Bike,7,3.88,2025-04-14
+RID0431,Rider_0431,Pune,Scooter,11,4.03,2024-12-09
+RID0432,Rider_0432,Bengaluru,Electric Bike,80,4.38,2024-09-25
+RID0433,Rider_0433,Hyderabad,Scooter,49,3.52,2024-08-18
+RID0434,Rider_0434,Nashik,Scooter,54,4.68,2024-06-05
+RID0435,Rider_0435,Pune,Scooter,2,4.63,2023-05-01
+RID0436,Rider_0436,Bengaluru,Scooter,5,3.85,2022-01-14
+RID0437,Rider_0437,Mumbai,Cycle,59,5.0,2022-06-20
+RID0438,Rider_0438,Jaipur,Scooter,16,4.28,2023-10-13
+RID0439,Rider_0439,Kolkata,Bike,66,4.16,2022-12-19
+RID0440,Rider_0440,Chennai,Bike,66,4.41,2025-10-01
+RID0441,Rider_0441,Jaipur,Electric Bike,81,4.35,2025-02-23
+RID0442,Rider_0442,Hyderabad,Bike,17,4.24,2024-07-27
+RID0443,Rider_0443,Bengaluru,Electric Bike,32,3.82,2023-07-26
+RID0444,Rider_0444,Ahmedabad,Bike,4,4.05,2025-02-15
+RID0445,Rider_0445,Jaipur,Bike,46,4.33,2023-07-23
+RID0446,Rider_0446,Ahmedabad,Bike,46,4.49,2023-12-20
+RID0447,Rider_0447,Pune,Bike,9,4.7,2024-09-26
+RID0448,Rider_0448,Bengaluru,Cycle,84,4.04,2023-05-22
+RID0449,Rider_0449,Nashik,Bike,49,4.23,2023-12-14
+RID0450,Rider_0450,Pune,Scooter,32,3.97,2023-03-26
+RID0451,Rider_0451,Delhi,Electric Bike,67,4.58,2022-08-23
+RID0452,Rider_0452,Ahmedabad,Scooter,38,4.09,2025-01-20
+RID0453,Rider_0453,Jaipur,Cycle,61,3.99,2025-10-02
+RID0454,Rider_0454,Kolkata,Bike,66,4.22,2023-10-08
+RID0455,Rider_0455,Jaipur,Scooter,70,3.61,2022-03-03
+RID0456,Rider_0456,Mumbai,Scooter,51,4.39,2023-03-28
+RID0457,Rider_0457,Bengaluru,Electric Bike,25,4.09,2025-05-25
+RID0458,Rider_0458,Pune,Scooter,23,5.0,2024-07-06
+RID0459,Rider_0459,Jaipur,Scooter,83,3.98,2023-01-05
+RID0460,Rider_0460,Kolkata,Scooter,47,4.11,2025-10-29
+RID0461,Rider_0461,Nashik,Scooter,47,4.56,2022-06-29
+RID0462,Rider_0462,Kolkata,Electric Bike,39,4.47,2023-08-26
+RID0463,Rider_0463,Kolkata,Bike,48,4.56,2023-12-01
+RID0464,Rider_0464,Ahmedabad,Bike,2,4.1,2022-08-18
+RID0465,Rider_0465,Delhi,Bike,52,3.8,2022-09-20
+RID0466,Rider_0466,Jaipur,Electric Bike,10,5.0,2024-06-17
+RID0467,Rider_0467,Nashik,Scooter,47,4.38,2022-03-09
+RID0468,Rider_0468,Kolkata,Bike,51,4.28,2023-07-15
+RID0469,Rider_0469,Hyderabad,Electric Bike,80,4.48,2024-09-10
+RID0470,Rider_0470,Kolkata,Bike,13,3.74,2024-04-05
+RID0471,Rider_0471,Nashik,Electric Bike,74,4.04,2023-06-23
+RID0472,Rider_0472,Chennai,Scooter,65,3.83,2025-10-27
+RID0473,Rider_0473,Ahmedabad,Scooter,65,4.26,2023-11-16
+RID0474,Rider_0474,Chennai,Bike,42,3.72,2023-10-04
+RID0475,Rider_0475,Delhi,Scooter,71,4.44,2024-06-21
+RID0476,Rider_0476,Nashik,Scooter,8,4.61,2023-02-28
+RID0477,Rider_0477,Hyderabad,Bike,41,4.6,2023-06-23
+RID0478,Rider_0478,Pune,Scooter,80,4.35,2025-10-05
+RID0479,Rider_0479,Ahmedabad,Bike,50,4.27,2022-11-07
+RID0480,Rider_0480,Chennai,Cycle,71,4.05,2024-07-23
+RID0481,Rider_0481,Pune,Scooter,48,4.36,2025-01-02
+RID0482,Rider_0482,Bengaluru,Bike,54,4.16,2023-03-04
+RID0483,Rider_0483,Ahmedabad,Scooter,60,3.55,2023-03-17
+RID0484,Rider_0484,Ahmedabad,Scooter,63,3.98,2023-03-20
+RID0485,Rider_0485,Chennai,Bike,37,4.48,2023-09-03
+RID0486,Rider_0486,Ahmedabad,Bike,56,3.81,2024-04-26
+RID0487,Rider_0487,Nashik,Bike,29,3.8,2024-11-20
+RID0488,Rider_0488,Bengaluru,Scooter,2,4.13,2023-05-24
+RID0489,Rider_0489,Bengaluru,Bike,9,3.44,2023-11-25
+RID0490,Rider_0490,Ahmedabad,Bike,53,4.46,2024-12-18
+RID0491,Rider_0491,Hyderabad,Electric Bike,50,4.42,2022-01-15
+RID0492,Rider_0492,Kolkata,Bike,21,4.53,2022-09-28
+RID0493,Rider_0493,Chennai,Bike,38,4.28,2022-06-07
+RID0494,Rider_0494,Nashik,Scooter,80,3.9,2022-09-25
+RID0495,Rider_0495,Pune,Scooter,69,3.77,2025-04-17
+RID0496,Rider_0496,Jaipur,Scooter,35,4.39,2022-11-22
+RID0497,Rider_0497,Nashik,Bike,46,4.45,2025-09-08
+RID0498,Rider_0498,Ahmedabad,Scooter,60,3.81,2025-05-08
+RID0499,Rider_0499,Nashik,Scooter,61,3.76,2023-06-10
+RID0500,Rider_0500,Mumbai,Bike,13,4.19,2022-05-08
+RID0501,Rider_0501,Nashik,Bike,24,4.25,2022-11-25
+RID0502,Rider_0502,Nashik,Scooter,40,4.53,2024-04-21
+RID0503,Rider_0503,Nashik,Scooter,76,4.43,2023-10-10
+RID0504,Rider_0504,Ahmedabad,Bike,9,4.17,2025-04-24
+RID0505,Rider_0505,Hyderabad,Scooter,61,4.56,2023-05-13
+RID0506,Rider_0506,Jaipur,Bike,35,4.08,2022-09-05
+RID0507,Rider_0507,Pune,Scooter,34,4.09,2024-07-30
+RID0508,Rider_0508,Ahmedabad,Electric Bike,48,4.5,2025-07-10
+RID0509,Rider_0509,Mumbai,Bike,17,4.54,2024-02-20
+RID0510,Rider_0510,Jaipur,Scooter,54,4.54,2024-09-22
+RID0511,Rider_0511,Bengaluru,Scooter,42,4.14,2024-03-27
+RID0512,Rider_0512,Kolkata,Electric Bike,34,4.23,2022-11-18
+RID0513,Rider_0513,Mumbai,Scooter,13,3.9,2024-02-10
+RID0514,Rider_0514,Pune,Scooter,14,4.51,2025-10-04
+RID0515,Rider_0515,Pune,Scooter,18,3.99,2025-10-26
+RID0516,Rider_0516,Delhi,Scooter,56,3.5,2025-03-11
+RID0517,Rider_0517,Jaipur,Cycle,33,4.05,2023-12-19
+RID0518,Rider_0518,Bengaluru,Scooter,2,3.9,2022-03-21
+RID0519,Rider_0519,Bengaluru,Scooter,74,3.25,2023-09-03
+RID0520,Rider_0520,Hyderabad,Cycle,68,4.0,2025-03-01
+RID0521,Rider_0521,Mumbai,Bike,59,4.47,2025-08-09
+RID0522,Rider_0522,Bengaluru,Scooter,57,4.34,2024-03-18
+RID0523,Rider_0523,Hyderabad,Cycle,55,4.34,2022-02-09
+RID0524,Rider_0524,Kolkata,Electric Bike,66,4.7,2025-05-30
+RID0525,Rider_0525,Kolkata,Bike,78,4.0,2025-03-18
+RID0526,Rider_0526,Ahmedabad,Scooter,82,3.8,2024-04-05
+RID0527,Rider_0527,Hyderabad,Bike,25,4.37,2023-07-28
+RID0528,Rider_0528,Jaipur,Scooter,28,4.32,2025-01-19
+RID0529,Rider_0529,Ahmedabad,Scooter,15,3.76,2023-02-26
+RID0530,Rider_0530,Jaipur,Scooter,45,4.14,2025-03-11
+RID0531,Rider_0531,Ahmedabad,Electric Bike,35,4.39,2023-04-11
+RID0532,Rider_0532,Pune,Bike,54,4.3,2025-01-20
+RID0533,Rider_0533,Bengaluru,Electric Bike,52,4.46,2024-08-12
+RID0534,Rider_0534,Ahmedabad,Scooter,50,3.96,2022-03-24
+RID0535,Rider_0535,Mumbai,Bike,2,3.7,2022-02-21
+RID0536,Rider_0536,Nashik,Electric Bike,54,3.88,2024-07-20
+RID0537,Rider_0537,Bengaluru,Electric Bike,13,4.5,2023-09-24
+RID0538,Rider_0538,Ahmedabad,Electric Bike,80,4.56,2025-06-09
+RID0539,Rider_0539,Bengaluru,Electric Bike,4,4.14,2024-12-26
+RID0540,Rider_0540,Mumbai,Bike,41,4.73,2025-08-03
+RID0541,Rider_0541,Bengaluru,Bike,34,4.14,2022-10-03
+RID0542,Rider_0542,Nashik,Bike,73,4.02,2024-12-09
+RID0543,Rider_0543,Chennai,Bike,1,3.71,2023-09-09
+RID0544,Rider_0544,Chennai,Electric Bike,54,4.17,2023-03-11
+RID0545,Rider_0545,Chennai,Scooter,70,4.57,2023-06-11
+RID0546,Rider_0546,Chennai,Bike,66,4.64,2025-04-16
+RID0547,Rider_0547,Ahmedabad,Scooter,25,4.57,2024-01-17
+RID0548,Rider_0548,Bengaluru,Scooter,28,4.37,2022-02-05
+RID0549,Rider_0549,Pune,Scooter,18,4.76,2023-11-01
+RID0550,Rider_0550,Jaipur,Electric Bike,28,3.86,2024-12-15
+RID0551,Rider_0551,Hyderabad,Scooter,36,4.61,2024-11-16
+RID0552,Rider_0552,Jaipur,Scooter,79,4.3,2023-11-11
+RID0553,Rider_0553,Kolkata,Bike,75,4.27,2025-01-16
+RID0554,Rider_0554,Jaipur,Scooter,70,3.7,2025-05-16
+RID0555,Rider_0555,Ahmedabad,Scooter,34,4.32,2022-03-20
+RID0556,Rider_0556,Bengaluru,Scooter,43,4.6,2023-12-04
+RID0557,Rider_0557,Mumbai,Bike,43,3.45,2025-05-13
+RID0558,Rider_0558,Mumbai,Scooter,39,4.48,2023-08-15
+RID0559,Rider_0559,Bengaluru,Bike,17,3.4,2025-10-28
+RID0560,Rider_0560,Nashik,Electric Bike,22,3.7,2025-03-28
+RID0561,Rider_0561,Pune,Scooter,49,4.17,2022-09-25
+RID0562,Rider_0562,Jaipur,Bike,18,4.75,2023-04-07
+RID0563,Rider_0563,Delhi,Scooter,7,4.16,2023-07-03
+RID0564,Rider_0564,Jaipur,Electric Bike,19,4.36,2023-11-14
+RID0565,Rider_0565,Jaipur,Scooter,77,3.88,2024-08-26
+RID0566,Rider_0566,Ahmedabad,Electric Bike,80,4.13,2025-03-27
+RID0567,Rider_0567,Hyderabad,Electric Bike,5,4.18,2024-02-22
+RID0568,Rider_0568,Mumbai,Cycle,23,4.77,2022-01-19
+RID0569,Rider_0569,Chennai,Scooter,68,3.94,2025-04-11
+RID0570,Rider_0570,Chennai,Bike,38,3.97,2023-05-05
+RID0571,Rider_0571,Bengaluru,Bike,18,4.58,2023-05-06
+RID0572,Rider_0572,Mumbai,Electric Bike,58,4.11,2025-03-11
+RID0573,Rider_0573,Delhi,Electric Bike,55,4.24,2025-02-14
+RID0574,Rider_0574,Delhi,Bike,55,4.35,2025-05-16
+RID0575,Rider_0575,Mumbai,Scooter,33,3.98,2025-07-04
+RID0576,Rider_0576,Mumbai,Bike,65,3.48,2022-08-13
+RID0577,Rider_0577,Delhi,Electric Bike,21,4.58,2022-09-07
+RID0578,Rider_0578,Delhi,Bike,32,4.24,2023-09-15
+RID0579,Rider_0579,Chennai,Scooter,76,3.75,2025-10-08
+RID0580,Rider_0580,Kolkata,Scooter,28,4.47,2023-04-27
+RID0581,Rider_0581,Kolkata,Bike,11,4.9,2023-04-24
+RID0582,Rider_0582,Jaipur,Electric Bike,43,4.62,2025-09-28
+RID0583,Rider_0583,Nashik,Scooter,57,4.93,2025-09-19
+RID0584,Rider_0584,Pune,Scooter,54,3.77,2024-03-01
+RID0585,Rider_0585,Hyderabad,Bike,22,4.29,2024-04-19
+RID0586,Rider_0586,Jaipur,Scooter,84,4.32,2023-07-14
+RID0587,Rider_0587,Nashik,Bike,63,4.16,2025-02-24
+RID0588,Rider_0588,Mumbai,Scooter,50,4.09,2025-05-06
+RID0589,Rider_0589,Bengaluru,Scooter,63,3.16,2023-01-05
+RID0590,Rider_0590,Nashik,Bike,65,4.79,2024-09-18
+RID0591,Rider_0591,Mumbai,Electric Bike,49,3.63,2024-01-01
+RID0592,Rider_0592,Delhi,Bike,78,4.52,2024-09-24
+RID0593,Rider_0593,Jaipur,Scooter,25,4.2,2023-08-19
+RID0594,Rider_0594,Pune,Cycle,1,4.19,2024-05-06
+RID0595,Rider_0595,Jaipur,Electric Bike,50,4.13,2024-06-11
+RID0596,Rider_0596,Ahmedabad,Scooter,22,4.27,2023-08-07
+RID0597,Rider_0597,Jaipur,Bike,70,4.42,2022-10-27
+RID0598,Rider_0598,Pune,Scooter,1,4.53,2022-05-19
+RID0599,Rider_0599,Mumbai,Scooter,67,4.16,2025-09-23
+RID0600,Rider_0600,Kolkata,Scooter,76,3.78,2024-06-06
+RID0601,Rider_0601,Hyderabad,Scooter,78,3.77,2023-09-19
+RID0602,Rider_0602,Ahmedabad,Electric Bike,33,4.56,2023-08-04
+RID0603,Rider_0603,Pune,Scooter,69,4.11,2023-07-28
+RID0604,Rider_0604,Delhi,Electric Bike,49,3.84,2023-09-26
+RID0605,Rider_0605,Mumbai,Electric Bike,2,3.94,2023-09-17
+RID0606,Rider_0606,Kolkata,Scooter,41,4.17,2025-07-17
+RID0607,Rider_0607,Kolkata,Bike,61,3.75,2023-09-27
+RID0608,Rider_0608,Chennai,Scooter,64,4.19,2024-10-06
+RID0609,Rider_0609,Chennai,Scooter,32,4.64,2023-11-17
+RID0610,Rider_0610,Pune,Scooter,31,4.16,2024-12-30
+RID0611,Rider_0611,Bengaluru,Scooter,55,3.58,2022-01-17
+RID0612,Rider_0612,Kolkata,Bike,2,4.5,2024-11-30
+RID0613,Rider_0613,Bengaluru,Scooter,72,4.59,2022-11-04
+RID0614,Rider_0614,Nashik,Scooter,31,4.61,2023-08-29
+RID0615,Rider_0615,Pune,Electric Bike,50,4.22,2024-06-01
+RID0616,Rider_0616,Hyderabad,Bike,40,5.0,2024-02-22
+RID0617,Rider_0617,Hyderabad,Bike,34,4.46,2022-03-15
+RID0618,Rider_0618,Mumbai,Scooter,35,5.0,2024-02-01
+RID0619,Rider_0619,Nashik,Cycle,66,4.67,2022-07-02
+RID0620,Rider_0620,Bengaluru,Bike,23,4.62,2022-12-04
+RID0621,Rider_0621,Nashik,Bike,80,3.98,2023-10-11
+RID0622,Rider_0622,Kolkata,Electric Bike,9,3.87,2024-06-04
+RID0623,Rider_0623,Chennai,Bike,36,4.24,2024-01-04
+RID0624,Rider_0624,Nashik,Scooter,3,4.13,2023-06-09
+RID0625,Rider_0625,Pune,Cycle,34,4.01,2022-05-05
+RID0626,Rider_0626,Jaipur,Electric Bike,77,4.15,2022-03-17
+RID0627,Rider_0627,Jaipur,Bike,48,4.13,2023-09-18
+RID0628,Rider_0628,Ahmedabad,Cycle,6,3.98,2025-09-20
+RID0629,Rider_0629,Chennai,Electric Bike,58,4.43,2025-02-18
+RID0630,Rider_0630,Hyderabad,Cycle,34,3.94,2023-08-06
+RID0631,Rider_0631,Mumbai,Scooter,11,4.18,2022-10-21
+RID0632,Rider_0632,Kolkata,Scooter,7,3.77,2023-05-05
+RID0633,Rider_0633,Delhi,Scooter,37,4.24,2023-11-17
+RID0634,Rider_0634,Delhi,Scooter,10,4.27,2024-05-28
+RID0635,Rider_0635,Nashik,Scooter,55,3.86,2024-02-14
+RID0636,Rider_0636,Pune,Scooter,55,4.22,2023-09-28
+RID0637,Rider_0637,Bengaluru,Scooter,74,4.17,2024-06-06
+RID0638,Rider_0638,Delhi,Scooter,78,4.04,2025-09-30
+RID0639,Rider_0639,Nashik,Bike,79,4.04,2023-08-05
+RID0640,Rider_0640,Chennai,Cycle,30,4.36,2022-03-12
+RID0641,Rider_0641,Delhi,Electric Bike,22,4.21,2025-04-06
+RID0642,Rider_0642,Jaipur,Scooter,63,4.54,2025-02-17
+RID0643,Rider_0643,Ahmedabad,Scooter,36,3.84,2024-04-03
+RID0644,Rider_0644,Ahmedabad,Cycle,66,4.13,2022-01-30
+RID0645,Rider_0645,Kolkata,Scooter,70,3.98,2025-06-01
+RID0646,Rider_0646,Delhi,Scooter,54,4.22,2022-09-14
+RID0647,Rider_0647,Chennai,Bike,40,4.29,2025-09-13
+RID0648,Rider_0648,Delhi,Cycle,73,3.79,2022-09-01
+RID0649,Rider_0649,Delhi,Bike,43,4.41,2022-01-05
+RID0650,Rider_0650,Ahmedabad,Electric Bike,16,4.96,2023-04-22
+RID0651,Rider_0651,Chennai,Scooter,10,4.26,2023-11-22
+RID0652,Rider_0652,Bengaluru,Scooter,7,3.9,2025-05-10
+RID0653,Rider_0653,Kolkata,Scooter,9,4.1,2022-03-01
+RID0654,Rider_0654,Hyderabad,Scooter,39,4.09,2022-12-08
+RID0655,Rider_0655,Jaipur,Cycle,50,3.97,2024-07-09
+RID0656,Rider_0656,Nashik,Bike,45,4.45,2023-12-23
+RID0657,Rider_0657,Kolkata,Bike,31,3.56,2025-04-09
+RID0658,Rider_0658,Ahmedabad,Electric Bike,32,4.3,2023-11-01
+RID0659,Rider_0659,Mumbai,Bike,44,4.65,2024-05-22
+RID0660,Rider_0660,Nashik,Bike,78,4.63,2022-11-27
+RID0661,Rider_0661,Kolkata,Bike,61,4.56,2023-07-06
+RID0662,Rider_0662,Jaipur,Scooter,11,3.97,2023-10-11
+RID0663,Rider_0663,Ahmedabad,Electric Bike,24,4.71,2024-04-23
+RID0664,Rider_0664,Ahmedabad,Scooter,79,4.33,2025-03-27
+RID0665,Rider_0665,Mumbai,Bike,73,4.7,2023-04-09
+RID0666,Rider_0666,Bengaluru,Scooter,36,4.58,2024-09-04
+RID0667,Rider_0667,Hyderabad,Scooter,22,4.31,2022-10-15
+RID0668,Rider_0668,Chennai,Electric Bike,70,4.11,2023-07-02
+RID0669,Rider_0669,Delhi,Scooter,70,5.0,2022-04-26
+RID0670,Rider_0670,Delhi,Bike,32,3.58,2023-01-13
+RID0671,Rider_0671,Chennai,Cycle,8,4.14,2025-01-15
+RID0672,Rider_0672,Hyderabad,Bike,43,3.71,2023-12-23
+RID0673,Rider_0673,Chennai,Cycle,52,4.24,2025-06-23
+RID0674,Rider_0674,Ahmedabad,Bike,58,4.32,2022-11-11
+RID0675,Rider_0675,Kolkata,Scooter,77,3.97,2023-08-26
+RID0676,Rider_0676,Hyderabad,Bike,40,4.0,2022-08-06
+RID0677,Rider_0677,Nashik,Electric Bike,77,3.74,2023-02-08
+RID0678,Rider_0678,Mumbai,Scooter,74,4.36,2022-03-02
+RID0679,Rider_0679,Pune,Electric Bike,4,4.04,2022-10-25
+RID0680,Rider_0680,Hyderabad,Electric Bike,46,4.35,2022-01-15
+RID0681,Rider_0681,Chennai,Bike,13,4.02,2024-07-29
+RID0682,Rider_0682,Jaipur,Bike,2,4.29,2025-09-23
+RID0683,Rider_0683,Chennai,Electric Bike,4,4.46,2022-03-05
+RID0684,Rider_0684,Chennai,Scooter,68,4.37,2023-05-21
+RID0685,Rider_0685,Hyderabad,Electric Bike,73,4.27,2025-05-29
+RID0686,Rider_0686,Pune,Scooter,42,4.16,2022-02-22
+RID0687,Rider_0687,Hyderabad,Scooter,83,4.37,2024-09-24
+RID0688,Rider_0688,Kolkata,Scooter,57,3.99,2024-03-24
+RID0689,Rider_0689,Jaipur,Scooter,4,4.13,2025-03-06
+RID0690,Rider_0690,Mumbai,Electric Bike,28,4.32,2023-10-21
+RID0691,Rider_0691,Bengaluru,Scooter,56,4.74,2022-04-24
+RID0692,Rider_0692,Mumbai,Electric Bike,59,3.99,2024-03-15
+RID0693,Rider_0693,Ahmedabad,Bike,60,3.89,2025-09-18
+RID0694,Rider_0694,Hyderabad,Electric Bike,61,4.3,2024-01-29
+RID0695,Rider_0695,Jaipur,Scooter,53,4.62,2022-03-12
+RID0696,Rider_0696,Ahmedabad,Bike,84,4.48,2022-05-21
+RID0697,Rider_0697,Nashik,Scooter,51,4.21,2023-11-17
+RID0698,Rider_0698,Pune,Scooter,31,4.63,2024-11-13
+RID0699,Rider_0699,Jaipur,Cycle,16,3.57,2022-10-23
+RID0700,Rider_0700,Bengaluru,Scooter,19,4.55,2023-06-11
+RID0701,Rider_0701,Chennai,Bike,37,4.09,2025-09-14
+RID0702,Rider_0702,Bengaluru,Cycle,41,4.42,2025-10-26
+RID0703,Rider_0703,Kolkata,Bike,9,4.55,2025-06-01
+RID0704,Rider_0704,Jaipur,Scooter,59,4.27,2024-04-07
+RID0705,Rider_0705,Delhi,Scooter,34,4.22,2025-06-05
+RID0706,Rider_0706,Bengaluru,Scooter,41,4.06,2023-11-18
+RID0707,Rider_0707,Delhi,Scooter,58,4.79,2025-10-20
+RID0708,Rider_0708,Chennai,Scooter,73,4.32,2023-05-21
+RID0709,Rider_0709,Ahmedabad,Electric Bike,48,4.28,2025-07-05
+RID0710,Rider_0710,Mumbai,Electric Bike,81,4.73,2024-01-25
+RID0711,Rider_0711,Pune,Cycle,60,4.02,2025-07-27
+RID0712,Rider_0712,Ahmedabad,Bike,83,4.11,2023-10-25
+RID0713,Rider_0713,Mumbai,Bike,35,4.53,2025-05-26
+RID0714,Rider_0714,Bengaluru,Bike,11,4.82,2024-01-07
+RID0715,Rider_0715,Jaipur,Cycle,21,4.22,2025-02-16
+RID0716,Rider_0716,Delhi,Bike,21,4.34,2025-09-20
+RID0717,Rider_0717,Pune,Scooter,29,3.64,2022-04-22
+RID0718,Rider_0718,Hyderabad,Cycle,25,4.65,2023-07-22
+RID0719,Rider_0719,Jaipur,Scooter,43,3.82,2022-01-07
+RID0720,Rider_0720,Kolkata,Bike,79,4.01,2023-01-29
+RID0721,Rider_0721,Ahmedabad,Bike,10,4.27,2022-03-11
+RID0722,Rider_0722,Bengaluru,Scooter,66,3.97,2023-08-19
+RID0723,Rider_0723,Jaipur,Scooter,48,3.52,2023-04-26
+RID0724,Rider_0724,Pune,Scooter,11,3.77,2022-03-14
+RID0725,Rider_0725,Mumbai,Bike,68,4.23,2023-06-18
+RID0726,Rider_0726,Chennai,Electric Bike,37,4.72,2023-10-01
+RID0727,Rider_0727,Jaipur,Electric Bike,56,4.7,2022-02-01
+RID0728,Rider_0728,Nashik,Scooter,79,4.33,2025-07-13
+RID0729,Rider_0729,Hyderabad,Scooter,13,4.25,2023-03-12
+RID0730,Rider_0730,Jaipur,Scooter,18,4.48,2022-10-09
+RID0731,Rider_0731,Bengaluru,Bike,16,4.66,2022-03-18
+RID0732,Rider_0732,Nashik,Electric Bike,47,4.24,2022-05-05
+RID0733,Rider_0733,Mumbai,Scooter,83,4.25,2024-08-24
+RID0734,Rider_0734,Delhi,Bike,58,4.27,2022-01-23
+RID0735,Rider_0735,Pune,Scooter,50,4.55,2022-05-11
+RID0736,Rider_0736,Chennai,Cycle,6,3.72,2024-06-20
+RID0737,Rider_0737,Delhi,Bike,29,4.21,2023-04-27
+RID0738,Rider_0738,Ahmedabad,Scooter,37,4.34,2024-12-07
+RID0739,Rider_0739,Kolkata,Cycle,42,3.54,2024-09-06
+RID0740,Rider_0740,Hyderabad,Bike,78,4.52,2024-07-28
+RID0741,Rider_0741,Nashik,Electric Bike,30,4.58,2022-04-05
+RID0742,Rider_0742,Mumbai,Scooter,1,3.52,2024-06-16
+RID0743,Rider_0743,Pune,Scooter,36,4.06,2025-06-14
+RID0744,Rider_0744,Mumbai,Bike,54,4.07,2025-02-17
+RID0745,Rider_0745,Chennai,Bike,33,3.89,2025-08-06
+RID0746,Rider_0746,Nashik,Scooter,74,3.94,2025-04-09
+RID0747,Rider_0747,Mumbai,Bike,68,4.02,2025-07-09
+RID0748,Rider_0748,Ahmedabad,Scooter,37,4.41,2023-04-16
+RID0749,Rider_0749,Ahmedabad,Bike,77,4.64,2022-12-24
+RID0750,Rider_0750,Bengaluru,Scooter,22,4.39,2024-03-22
+RID0751,Rider_0751,Mumbai,Bike,78,3.88,2022-09-23
+RID0752,Rider_0752,Ahmedabad,Scooter,62,4.48,2024-07-10
+RID0753,Rider_0753,Ahmedabad,Bike,14,4.41,2025-10-18
+RID0754,Rider_0754,Ahmedabad,Scooter,31,3.17,2023-04-24
+RID0755,Rider_0755,Ahmedabad,Bike,56,4.63,2023-04-26
+RID0756,Rider_0756,Delhi,Bike,29,4.25,2024-06-09
+RID0757,Rider_0757,Hyderabad,Bike,68,4.26,2024-05-03
+RID0758,Rider_0758,Pune,Scooter,22,3.59,2024-07-12
+RID0759,Rider_0759,Chennai,Bike,77,4.76,2023-07-17
+RID0760,Rider_0760,Ahmedabad,Scooter,81,4.32,2022-01-01
+RID0761,Rider_0761,Mumbai,Bike,9,4.47,2022-11-30
+RID0762,Rider_0762,Bengaluru,Cycle,63,3.74,2022-04-29
+RID0763,Rider_0763,Chennai,Bike,57,4.38,2022-08-20
+RID0764,Rider_0764,Bengaluru,Bike,12,4.39,2024-10-25
+RID0765,Rider_0765,Jaipur,Scooter,56,4.15,2022-05-26
+RID0766,Rider_0766,Chennai,Bike,25,3.75,2022-04-16
+RID0767,Rider_0767,Delhi,Scooter,69,4.18,2022-10-10
+RID0768,Rider_0768,Bengaluru,Scooter,76,3.87,2023-12-12
+RID0769,Rider_0769,Nashik,Scooter,1,3.96,2022-02-16
+RID0770,Rider_0770,Ahmedabad,Bike,70,4.61,2022-03-04
+RID0771,Rider_0771,Chennai,Bike,83,4.23,2025-06-11
+RID0772,Rider_0772,Bengaluru,Bike,30,4.17,2025-03-05
+RID0773,Rider_0773,Mumbai,Scooter,83,3.79,2022-11-02
+RID0774,Rider_0774,Jaipur,Scooter,60,4.18,2024-02-16
+RID0775,Rider_0775,Pune,Scooter,48,4.15,2024-12-06
+RID0776,Rider_0776,Delhi,Electric Bike,9,3.86,2022-10-13
+RID0777,Rider_0777,Chennai,Scooter,42,4.58,2024-01-29
+RID0778,Rider_0778,Chennai,Scooter,13,4.56,2025-04-22
+RID0779,Rider_0779,Kolkata,Scooter,25,3.93,2022-03-19
+RID0780,Rider_0780,Pune,Scooter,76,4.34,2022-06-17
+RID0781,Rider_0781,Bengaluru,Bike,10,3.55,2025-03-20
+RID0782,Rider_0782,Pune,Bike,46,4.31,2025-06-24
+RID0783,Rider_0783,Bengaluru,Bike,83,4.47,2024-07-24
+RID0784,Rider_0784,Bengaluru,Electric Bike,12,3.81,2025-09-22
+RID0785,Rider_0785,Jaipur,Electric Bike,16,4.21,2024-11-06
+RID0786,Rider_0786,Hyderabad,Bike,42,4.24,2024-07-09
+RID0787,Rider_0787,Chennai,Bike,42,5.0,2022-02-03
+RID0788,Rider_0788,Mumbai,Electric Bike,39,5.0,2025-03-19
+RID0789,Rider_0789,Ahmedabad,Scooter,19,4.31,2023-03-25
+RID0790,Rider_0790,Chennai,Bike,84,3.97,2025-02-27
+RID0791,Rider_0791,Jaipur,Electric Bike,9,4.29,2022-01-06
+RID0792,Rider_0792,Kolkata,Scooter,2,4.59,2023-09-28
+RID0793,Rider_0793,Ahmedabad,Bike,21,3.61,2024-05-20
+RID0794,Rider_0794,Jaipur,Scooter,63,3.47,2022-06-20
+RID0795,Rider_0795,Pune,Electric Bike,11,3.8,2023-05-31
+RID0796,Rider_0796,Chennai,Scooter,64,4.47,2022-04-27
+RID0797,Rider_0797,Hyderabad,Scooter,34,4.49,2023-10-16
+RID0798,Rider_0798,Hyderabad,Bike,66,4.35,2022-05-26
+RID0799,Rider_0799,Hyderabad,Scooter,19,4.59,2022-12-08
+RID0800,Rider_0800,Nashik,Scooter,66,4.14,2023-12-20
+RID0801,Rider_0801,Nashik,Scooter,1,4.11,2023-09-26
+RID0802,Rider_0802,Delhi,Scooter,60,4.33,2022-02-19
+RID0803,Rider_0803,Nashik,Scooter,2,4.8,2025-02-08
+RID0804,Rider_0804,Bengaluru,Scooter,36,4.34,2023-11-04
+RID0805,Rider_0805,Ahmedabad,Electric Bike,60,4.17,2023-02-20
+RID0806,Rider_0806,Pune,Electric Bike,5,4.34,2023-02-06
+RID0807,Rider_0807,Mumbai,Scooter,78,4.7,2022-05-21
+RID0808,Rider_0808,Mumbai,Cycle,82,4.07,2025-05-05
+RID0809,Rider_0809,Chennai,Scooter,58,4.04,2024-11-30
+RID0810,Rider_0810,Kolkata,Scooter,21,4.03,2022-05-07
+RID0811,Rider_0811,Pune,Bike,60,4.49,2025-05-16
+RID0812,Rider_0812,Mumbai,Bike,26,3.93,2024-08-10
+RID0813,Rider_0813,Jaipur,Bike,56,4.42,2024-08-21
+RID0814,Rider_0814,Hyderabad,Bike,13,3.69,2022-04-24
+RID0815,Rider_0815,Ahmedabad,Scooter,52,4.11,2023-01-31
+RID0816,Rider_0816,Pune,Cycle,28,4.18,2024-01-09
+RID0817,Rider_0817,Delhi,Scooter,50,4.83,2024-07-31
+RID0818,Rider_0818,Hyderabad,Electric Bike,28,4.54,2023-04-13
+RID0819,Rider_0819,Ahmedabad,Bike,23,4.08,2025-01-26
+RID0820,Rider_0820,Kolkata,Bike,31,4.02,2024-02-09
+RID0821,Rider_0821,Pune,Bike,74,3.96,2025-03-22
+RID0822,Rider_0822,Bengaluru,Scooter,34,3.81,2022-04-13
+RID0823,Rider_0823,Chennai,Bike,59,4.77,2023-02-08
+RID0824,Rider_0824,Pune,Bike,57,3.94,2023-12-02
+RID0825,Rider_0825,Mumbai,Bike,51,4.8,2025-01-04
+RID0826,Rider_0826,Jaipur,Scooter,82,4.23,2023-12-14
+RID0827,Rider_0827,Pune,Cycle,4,4.17,2023-02-12
+RID0828,Rider_0828,Ahmedabad,Bike,44,4.23,2025-03-27
+RID0829,Rider_0829,Chennai,Bike,82,4.62,2022-02-19
+RID0830,Rider_0830,Nashik,Bike,84,3.9,2022-03-20
+RID0831,Rider_0831,Chennai,Scooter,38,4.38,2023-05-15
+RID0832,Rider_0832,Mumbai,Scooter,5,4.19,2022-06-22
+RID0833,Rider_0833,Kolkata,Bike,31,4.34,2023-03-09
+RID0834,Rider_0834,Kolkata,Bike,32,4.13,2025-10-04
+RID0835,Rider_0835,Bengaluru,Scooter,31,4.07,2023-08-16
+RID0836,Rider_0836,Bengaluru,Bike,3,4.38,2023-11-14
+RID0837,Rider_0837,Delhi,Scooter,78,3.72,2023-07-13
+RID0838,Rider_0838,Chennai,Electric Bike,51,4.69,2024-09-21
+RID0839,Rider_0839,Bengaluru,Cycle,33,4.24,2023-06-26
+RID0840,Rider_0840,Ahmedabad,Bike,83,4.01,2023-02-13
+RID0841,Rider_0841,Jaipur,Electric Bike,72,4.33,2022-01-22
+RID0842,Rider_0842,Mumbai,Scooter,18,3.96,2024-06-01
+RID0843,Rider_0843,Ahmedabad,Bike,16,4.23,2025-01-20
+RID0844,Rider_0844,Delhi,Bike,61,4.23,2023-08-16
+RID0845,Rider_0845,Mumbai,Scooter,74,4.64,2023-03-17
+RID0846,Rider_0846,Bengaluru,Electric Bike,65,4.3,2025-03-10
+RID0847,Rider_0847,Nashik,Electric Bike,70,3.81,2025-08-21
+RID0848,Rider_0848,Mumbai,Scooter,9,4.4,2023-08-31
+RID0849,Rider_0849,Pune,Scooter,15,4.45,2022-10-14
+RID0850,Rider_0850,Ahmedabad,Bike,37,3.64,2024-08-05
+RID0851,Rider_0851,Chennai,Scooter,50,3.78,2024-05-21
+RID0852,Rider_0852,Bengaluru,Bike,12,4.9,2023-04-11
+RID0853,Rider_0853,Ahmedabad,Scooter,6,4.08,2025-02-06
+RID0854,Rider_0854,Chennai,Scooter,30,4.09,2022-10-14
+RID0855,Rider_0855,Bengaluru,Scooter,60,4.19,2022-03-08
+RID0856,Rider_0856,Kolkata,Bike,68,3.98,2022-11-01
+RID0857,Rider_0857,Jaipur,Cycle,69,3.58,2024-11-07
+RID0858,Rider_0858,Delhi,Bike,25,3.81,2024-03-03
+RID0859,Rider_0859,Ahmedabad,Bike,25,3.98,2024-08-18
+RID0860,Rider_0860,Mumbai,Scooter,79,4.02,2023-11-19
+RID0861,Rider_0861,Pune,Scooter,14,3.93,2022-06-12
+RID0862,Rider_0862,Pune,Scooter,66,3.68,2024-09-10
+RID0863,Rider_0863,Hyderabad,Electric Bike,1,4.01,2024-07-23
+RID0864,Rider_0864,Hyderabad,Bike,23,4.59,2025-04-02
+RID0865,Rider_0865,Jaipur,Scooter,17,3.96,2022-06-25
+RID0866,Rider_0866,Nashik,Bike,36,4.14,2022-02-21
+RID0867,Rider_0867,Kolkata,Bike,10,4.71,2023-02-28
+RID0868,Rider_0868,Nashik,Bike,52,3.96,2025-01-23
+RID0869,Rider_0869,Nashik,Bike,38,5.0,2022-05-23
+RID0870,Rider_0870,Delhi,Scooter,51,4.51,2025-04-19
+RID0871,Rider_0871,Bengaluru,Electric Bike,62,4.23,2025-08-18
+RID0872,Rider_0872,Delhi,Electric Bike,48,4.11,2024-09-22
+RID0873,Rider_0873,Pune,Scooter,44,4.67,2025-09-05
+RID0874,Rider_0874,Kolkata,Scooter,32,3.96,2024-08-09
+RID0875,Rider_0875,Jaipur,Bike,56,4.05,2022-05-03
+RID0876,Rider_0876,Jaipur,Bike,80,4.76,2025-08-07
+RID0877,Rider_0877,Bengaluru,Scooter,13,4.07,2025-01-18
+RID0878,Rider_0878,Chennai,Scooter,8,4.04,2025-05-30
+RID0879,Rider_0879,Jaipur,Scooter,68,3.97,2022-06-17
+RID0880,Rider_0880,Ahmedabad,Scooter,54,3.52,2023-05-30
+RID0881,Rider_0881,Pune,Bike,49,4.56,2022-10-07
+RID0882,Rider_0882,Pune,Bike,3,4.18,2024-06-19
+RID0883,Rider_0883,Nashik,Cycle,37,4.57,2024-05-09
+RID0884,Rider_0884,Jaipur,Bike,47,4.14,2024-01-20
+RID0885,Rider_0885,Ahmedabad,Cycle,64,4.05,2022-08-21
+RID0886,Rider_0886,Chennai,Bike,16,3.97,2022-05-30
+RID0887,Rider_0887,Nashik,Bike,51,4.44,2025-10-07
+RID0888,Rider_0888,Delhi,Scooter,8,3.92,2022-11-19
+RID0889,Rider_0889,Kolkata,Bike,69,4.33,2025-09-03
+RID0890,Rider_0890,Bengaluru,Electric Bike,5,4.21,2023-12-08
+RID0891,Rider_0891,Hyderabad,Scooter,48,3.84,2022-01-28
+RID0892,Rider_0892,Mumbai,Scooter,81,4.04,2023-09-26
+RID0893,Rider_0893,Chennai,Scooter,30,4.2,2025-05-12
+RID0894,Rider_0894,Hyderabad,Bike,11,4.09,2024-03-14
+RID0895,Rider_0895,Ahmedabad,Scooter,55,4.86,2025-08-17
+RID0896,Rider_0896,Nashik,Bike,31,4.28,2025-01-21
+RID0897,Rider_0897,Jaipur,Scooter,56,4.13,2025-05-26
+RID0898,Rider_0898,Chennai,Scooter,40,4.07,2025-01-30
+RID0899,Rider_0899,Ahmedabad,Electric Bike,30,4.12,2024-08-25
+RID0900,Rider_0900,Delhi,Scooter,3,3.99,2023-01-16
+RID0901,Rider_0901,Kolkata,Electric Bike,32,3.91,2024-05-23
+RID0902,Rider_0902,Mumbai,Bike,78,4.41,2023-01-07
+RID0903,Rider_0903,Pune,Scooter,84,4.74,2024-06-13
+RID0904,Rider_0904,Pune,Scooter,2,4.04,2024-05-11
+RID0905,Rider_0905,Bengaluru,Bike,17,4.35,2025-01-19
+RID0906,Rider_0906,Kolkata,Bike,77,3.97,2023-06-15
+RID0907,Rider_0907,Delhi,Scooter,70,4.24,2023-02-18
+RID0908,Rider_0908,Nashik,Scooter,3,3.74,2025-09-05
+RID0909,Rider_0909,Pune,Bike,36,3.9,2023-04-10
+RID0910,Rider_0910,Delhi,Scooter,35,3.89,2024-06-07
+RID0911,Rider_0911,Hyderabad,Bike,83,4.15,2025-05-24
+RID0912,Rider_0912,Bengaluru,Bike,66,3.79,2022-12-28
+RID0913,Rider_0913,Chennai,Bike,65,3.42,2023-06-21
+RID0914,Rider_0914,Hyderabad,Scooter,3,3.72,2022-05-28
+RID0915,Rider_0915,Bengaluru,Electric Bike,59,4.14,2022-09-04
+RID0916,Rider_0916,Chennai,Electric Bike,69,3.92,2024-10-10
+RID0917,Rider_0917,Bengaluru,Bike,35,4.0,2022-06-13
+RID0918,Rider_0918,Ahmedabad,Bike,40,4.29,2023-03-25
+RID0919,Rider_0919,Hyderabad,Electric Bike,22,3.91,2022-07-13
+RID0920,Rider_0920,Delhi,Scooter,40,4.17,2022-09-25
+RID0921,Rider_0921,Mumbai,Bike,29,4.95,2025-01-26
+RID0922,Rider_0922,Nashik,Electric Bike,16,4.07,2022-12-20
+RID0923,Rider_0923,Mumbai,Electric Bike,84,4.13,2023-11-29
+RID0924,Rider_0924,Kolkata,Bike,20,4.33,2024-08-30
+RID0925,Rider_0925,Kolkata,Electric Bike,16,3.91,2025-07-22
+RID0926,Rider_0926,Mumbai,Scooter,68,3.99,2024-07-10
+RID0927,Rider_0927,Mumbai,Electric Bike,14,4.17,2023-07-15
+RID0928,Rider_0928,Mumbai,Scooter,1,4.27,2022-05-22
+RID0929,Rider_0929,Nashik,Scooter,50,3.87,2023-09-11
+RID0930,Rider_0930,Chennai,Scooter,27,4.4,2024-07-19
+RID0931,Rider_0931,Mumbai,Bike,59,4.74,2022-01-20
+RID0932,Rider_0932,Jaipur,Scooter,27,3.53,2024-05-13
+RID0933,Rider_0933,Nashik,Scooter,8,4.34,2022-01-17
+RID0934,Rider_0934,Chennai,Bike,23,4.17,2025-01-25
+RID0935,Rider_0935,Chennai,Electric Bike,34,4.1,2025-09-06
+RID0936,Rider_0936,Jaipur,Bike,27,4.31,2022-05-02
+RID0937,Rider_0937,Delhi,Electric Bike,51,4.68,2025-07-31
+RID0938,Rider_0938,Pune,Scooter,11,4.29,2023-01-17
+RID0939,Rider_0939,Ahmedabad,Scooter,55,4.54,2022-04-17
+RID0940,Rider_0940,Hyderabad,Electric Bike,15,4.19,2025-01-29
+RID0941,Rider_0941,Kolkata,Scooter,51,4.33,2023-03-21
+RID0942,Rider_0942,Pune,Bike,47,4.01,2023-09-08
+RID0943,Rider_0943,Hyderabad,Bike,14,4.21,2025-10-10
+RID0944,Rider_0944,Hyderabad,Scooter,48,4.1,2025-06-26
+RID0945,Rider_0945,Hyderabad,Electric Bike,82,4.24,2024-01-22
+RID0946,Rider_0946,Chennai,Scooter,79,3.62,2024-08-26
+RID0947,Rider_0947,Delhi,Bike,64,3.81,2023-01-23
+RID0948,Rider_0948,Nashik,Electric Bike,45,4.62,2022-03-17
+RID0949,Rider_0949,Ahmedabad,Scooter,65,4.69,2024-09-12
+RID0950,Rider_0950,Delhi,Scooter,37,3.59,2023-09-24
+RID0951,Rider_0951,Bengaluru,Scooter,27,4.0,2025-07-20
+RID0952,Rider_0952,Hyderabad,Bike,8,3.94,2023-02-20
+RID0953,Rider_0953,Hyderabad,Scooter,41,4.29,2022-11-06
+RID0954,Rider_0954,Kolkata,Scooter,62,4.17,2024-12-01
+RID0955,Rider_0955,Nashik,Bike,73,4.44,2024-01-15
+RID0956,Rider_0956,Ahmedabad,Bike,38,3.73,2022-07-29
+RID0957,Rider_0957,Nashik,Electric Bike,59,4.32,2024-06-16
+RID0958,Rider_0958,Mumbai,Electric Bike,64,4.08,2025-05-20
+RID0959,Rider_0959,Pune,Bike,21,3.94,2024-05-28
+RID0960,Rider_0960,Ahmedabad,Bike,17,4.35,2024-10-18
+RID0961,Rider_0961,Nashik,Bike,48,4.11,2022-08-21
+RID0962,Rider_0962,Chennai,Bike,52,4.16,2024-03-31
+RID0963,Rider_0963,Delhi,Scooter,4,4.67,2024-08-27
+RID0964,Rider_0964,Chennai,Scooter,61,4.22,2024-02-25
+RID0965,Rider_0965,Mumbai,Bike,41,4.88,2025-08-07
+RID0966,Rider_0966,Nashik,Scooter,31,3.38,2025-08-25
+RID0967,Rider_0967,Pune,Scooter,40,4.2,2024-01-27
+RID0968,Rider_0968,Ahmedabad,Bike,41,3.81,2025-04-24
+RID0969,Rider_0969,Delhi,Scooter,61,3.88,2022-04-18
+RID0970,Rider_0970,Jaipur,Scooter,6,3.97,2025-07-14
+RID0971,Rider_0971,Ahmedabad,Scooter,72,4.52,2022-07-29
+RID0972,Rider_0972,Jaipur,Scooter,23,4.06,2025-02-25
+RID0973,Rider_0973,Ahmedabad,Electric Bike,73,3.8,2023-09-17
+RID0974,Rider_0974,Kolkata,Scooter,14,4.43,2023-05-06
+RID0975,Rider_0975,Chennai,Electric Bike,31,3.79,2025-03-24
+RID0976,Rider_0976,Pune,Scooter,32,4.79,2022-08-26
+RID0977,Rider_0977,Jaipur,Bike,15,3.75,2024-03-18
+RID0978,Rider_0978,Hyderabad,Bike,8,4.1,2023-02-22
+RID0979,Rider_0979,Hyderabad,Scooter,1,4.87,2023-01-06
+RID0980,Rider_0980,Ahmedabad,Scooter,70,4.09,2025-09-08
+RID0981,Rider_0981,Pune,Scooter,10,4.35,2022-08-17
+RID0982,Rider_0982,Mumbai,Bike,62,4.16,2025-09-11
+RID0983,Rider_0983,Nashik,Bike,2,4.2,2022-02-07
+RID0984,Rider_0984,Nashik,Scooter,73,3.91,2022-10-13
+RID0985,Rider_0985,Nashik,Scooter,21,4.36,2023-06-09
+RID0986,Rider_0986,Pune,Scooter,80,4.66,2022-11-13
+RID0987,Rider_0987,Hyderabad,Bike,40,3.52,2022-12-30
+RID0988,Rider_0988,Chennai,Scooter,48,3.88,2024-07-10
+RID0989,Rider_0989,Hyderabad,Scooter,41,4.01,2022-03-26
+RID0990,Rider_0990,Pune,Cycle,63,3.89,2024-02-14
+RID0991,Rider_0991,Pune,Electric Bike,19,4.42,2023-07-23
+RID0992,Rider_0992,Ahmedabad,Scooter,42,3.99,2024-03-01
+RID0993,Rider_0993,Jaipur,Bike,21,4.23,2023-05-01
+RID0994,Rider_0994,Kolkata,Electric Bike,67,4.72,2025-06-23
+RID0995,Rider_0995,Mumbai,Electric Bike,73,3.57,2023-04-08
+RID0996,Rider_0996,Delhi,Scooter,46,4.31,2024-02-19
+RID0997,Rider_0997,Delhi,Scooter,53,4.16,2023-09-06
+RID0998,Rider_0998,Mumbai,Scooter,62,4.16,2024-03-23
+RID0999,Rider_0999,Mumbai,Scooter,35,3.88,2023-07-10
+RID1000,Rider_1000,Delhi,Electric Bike,24,4.07,2024-07-14
